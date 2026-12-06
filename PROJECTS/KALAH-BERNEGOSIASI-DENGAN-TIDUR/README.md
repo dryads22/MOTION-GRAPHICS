@@ -34,6 +34,8 @@ Project video baru. Folder ini menampung seluruh dokumen dan aset produksi khusu
 6. Folder ini baru berisi kerangka kerja. Isi kreatif akan ditambahkan setelah brief dan konsep dikembangkan.
 
 ## Status
-- Tahap: **01 — Project setup / brief belum diisi**
+- Tahap: **01 — Brief dan konsep awal disusun**
+- Durasi tiap episode: **±1 menit (60 detik)**
+- Jumlah episode: **5 episode**
 - Formula cerita: **wajib digunakan**
 - Master prompt: gunakan `/README.md` pada root repository.
