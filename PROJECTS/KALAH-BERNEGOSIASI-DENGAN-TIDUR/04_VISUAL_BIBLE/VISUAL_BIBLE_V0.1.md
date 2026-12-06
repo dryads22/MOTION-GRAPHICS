@@ -1,0 +1,124 @@
+# VISUAL BIBLE V0.1 — KALAH BERNEGOSIASI DENGAN TIDUR
+
+**Status:** PROPOSAL VISUAL — menunggu persetujuan pengguna  
+**Cakupan:** seluruh lima episode  
+**Target produksi:** 9:16 vertikal, 3D cinematic realistis, Google Flow (maks. 8 detik/klip)  
+**Prinsip:** satu identitas karakter utama yang sama di seluruh serial.
+
+> Dokumen ini adalah rancangan awal untuk ditinjau. Belum ada desain karakter, wajah, wardrobe, atau environment yang dikunci. Jangan menghasilkan keyframe/klip final sebelum pengguna menyetujui rancangan karakter dan Visual Bible.
+
+## 1. Arah visual serial
+
+- **Gaya utama:** 3D cinematic realistis dengan proporsi manusia natural, material yang terasa nyata, ekspresi mikro yang terbaca, dan detail lingkungan yang terkontrol.
+- **Nada:** komedi observasional yang hangat; konflik terasa akrab, bukan slapstick berlebihan.
+- **Dunia cerita:** kehidupan sehari-hari kontemporer. Ruang pribadi tokoh menjadi lokasi berulang; kamar harus terasa dihuni dan konsisten, bukan set generik yang berubah tiap adegan.
+- **Rasio:** 9:16; komposisi subjek dan properti penting berada di area aman tengah agar tetap terbaca pada layar ponsel.
+- **Gerak:** animasi natural, timing komedi berbasis jeda dan perubahan ekspresi kecil; hindari gerakan kartun berlebihan.
+- **Kamera:** framing sinematik sederhana; medium shot untuk konteks, close-up untuk ekspresi/ponsel/jam, insert untuk penanda waktu. Pergerakan kamera halus dan punya motivasi naratif.
+
+## 2. Usulan karakter utama — belum dikunci
+
+### Character ID sementara
+**SLEEPER_01** (nama kerja; dapat diganti setelah disetujui).
+
+### Rekomendasi desain awal
+- Satu orang dewasa muda, tampak sekitar 28–32 tahun.
+- Rupa sehari-hari yang relatable, bukan model fashion atau figur komedi ekstrem.
+- Bentuk wajah, warna kulit, tekstur rambut, tinggi, proporsi tubuh, dan ciri khas harus ditentukan serta dikunci melalui satu master reference yang disetujui.
+- Ekspresi dasar: mudah mengantuk, sedikit terdistraksi, ekspresif melalui mata dan gerakan kecil; tidak dibuat berlebihan.
+- Wardrobe malam: pakaian rumah/piyama sederhana dengan warna solid, tanpa logo atau pola ramai. Satu set wardrobe dasar yang konsisten lintas episode; variasi hanya bila alur waktu atau cerita mengharuskannya dan disetujui.
+- Siluet dan ciri khas visual harus mudah dikenali pada medium shot maupun close-up.
+
+**Catatan:** usia tampak dan gender di atas adalah rekomendasi kreatif, bukan keputusan final. Detail wajah dan tubuh tidak boleh ditebak atau diklaim telah dikunci. Pengguna perlu menyetujui atau mengubah profil ini sebelum master character reference dibuat.
+
+## 3. Environment utama — kamar tidur
+
+### ENV_BEDROOM_01 (nama kerja)
+- Kamar tidur kontemporer yang sederhana, nyaman, dan cukup personal.
+- Tempat tidur, meja samping, lampu tidur, ponsel, charger, dan jam digital menjadi elemen berulang.
+- Tata letak dasar harus tetap: posisi ranjang, meja, lampu, pintu/jendela, dan sumber cahaya.
+- Hindari dekorasi yang terlalu ramai agar fokus tetap pada tokoh, ponsel, dan perubahan waktu.
+- Buat denah/framing master setelah arah desain karakter disetujui; jangan mengubah orientasi kamar antar-klip.
+
+## 4. Properti kontinuitas
+
+| Prop ID | Properti | Aturan |
+|---|---|---|
+| PROP_PHONE_01 | Ponsel tokoh | Bentuk, warna, casing, dan ukuran konsisten; layar dapat berubah sesuai cerita. |
+| PROP_CLOCK_01 | Jam digital | Bentuk dan lokasi tetap; angka waktu presisi ditambahkan saat editing. |
+| PROP_BEDSIDE_01 | Meja samping tempat tidur | Posisi dan material tetap. |
+| PROP_LAMP_01 | Lampu tidur | Sumber cahaya praktis utama pada adegan malam; bentuk dan warna tetap. |
+| PROP_CHARGER_01 | Charger ponsel | Posisi konsisten; menjadi elemen penting pada episode strategi perubahan kebiasaan. |
+
+## 5. Warna, pencahayaan, dan material — usulan
+
+- **Palet malam:** biru gelap / navy pada bayangan dan area luar jendela, dipadukan amber hangat dari lampu kamar.
+- **Kulit dan wardrobe:** warna natural dan tidak terlalu jenuh.
+- **Material:** kain, kayu, plastik, kaca, dan logam dengan roughness/refleksi realistis; hindari tampilan terlalu glossy.
+- **Kontras:** cukup untuk memisahkan wajah dan tangan dari latar, tetapi tidak membuat kamar tampak seperti film horor.
+- **Perjalanan waktu:** perubahan waktu ditunjukkan melalui jam, posisi ponsel, pose tokoh, dan perubahan cahaya yang halus. Jangan mengubah desain kamar hanya untuk menandai waktu.
+
+## 6. Aturan kontinuitas karakter lintas lima episode
+
+Setelah master reference disetujui, elemen berikut menjadi tetap:
+1. Identitas wajah dan geometri kepala.
+2. Warna kulit dan karakteristik tekstur.
+3. Gaya, warna, dan panjang rambut.
+4. Usia tampak.
+5. Tinggi dan proporsi tubuh.
+6. Ciri khas yang mudah dikenali.
+7. Wardrobe dasar dan aksesori tetap, kecuali ada perubahan cerita yang disetujui.
+
+Yang boleh berubah sesuai kebutuhan cerita:
+- pose, gestur, arah pandang, dan ekspresi;
+- framing, lensa, angle, dan gerak kamera;
+- posisi tubuh terhadap properti, selama tata letak lingkungan tidak berubah;
+- tingkat kerapian wardrobe secara wajar sesuai kontinuitas waktu.
+
+Yang tidak boleh dilakukan:
+- mengganti wajah atau membuat tokoh tampak seperti orang berbeda;
+- mengubah usia, bentuk tubuh, rambut, atau warna kulit tanpa persetujuan;
+- mengganti pakaian/aksesori secara acak antar-klip;
+- mengubah layout kamar atau bentuk properti kontinuitas tanpa alasan dan approval.
+
+## 7. Standar pembuatan master character reference
+
+Setelah profil karakter disetujui, siapkan satu lembar referensi master yang memuat:
+- full-body front, 3/4, side, dan back view;
+- neutral face, sleepy, distracted, surprised, guilty/realizing, relieved;
+- close-up wajah untuk identitas;
+- wardrobe lengkap dan aksesori;
+- proporsi tubuh yang konsisten;
+- pencahayaan netral untuk membaca warna dan bentuk.
+
+Master reference harus dibuat dari satu desain dasar yang sama. Jangan membuat variasi wajah independen yang dapat menggeser identitas.
+
+## 8. Standar environment reference
+
+Setelah desain kamar disetujui, siapkan:
+- establishing wide shot;
+- view dari arah ranjang ke meja samping;
+- view dari arah meja samping ke ranjang;
+- diagram tata letak posisi ranjang, meja, lampu, pintu/jendela;
+- close-up properti kontinuitas;
+- versi lighting malam utama dan variasi intensitas yang masih mempertahankan layout.
+
+## 9. Pipeline visual berikutnya
+
+1. Pengguna meninjau dan menyetujui/merevisi profil karakter sementara.
+2. Tetapkan Character ID final dan spesifikasi identitas visual.
+3. Buat master character reference; pengguna menyetujui sebelum dikunci.
+4. Buat environment dan prop master reference.
+5. Kunci Visual Bible V1.0 dan catat checksum/link referensi di continuity log.
+6. Baru setelah itu mulai storyboard dan keyframe Episode 1.
+
+## 10. Keputusan yang masih menunggu pengguna
+
+- [ ] Persetujuan/revisi Character ID dan profil karakter sementara.
+- [ ] Persetujuan/revisi gender dan usia tampak.
+- [ ] Persetujuan arah wardrobe malam.
+- [ ] Persetujuan gaya kamar tidur dan palet visual.
+- [ ] Persetujuan pembuatan master character reference.
+- [ ] Persetujuan environment/prop reference.
+
+**Status akhir dokumen:** proposal V0.1; tidak ada elemen visual yang dianggap locked sampai pengguna menyetujuinya secara eksplisit.
