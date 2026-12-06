@@ -3,7 +3,14 @@
 Folder ini adalah **sumber utama seluruh materi Episode 01**. Simpan semua dokumen dan aset episode ini di sini agar tidak tersebar di folder lintas-episode.
 
 ## Status
-Draft breakdown V0.1 tersedia; menunggu persetujuan konsep.
+- Breakdown konsep V0.1: **disetujui pengguna**.
+- Script dan voice-over V0.1: tersedia, **menunggu persetujuan pengguna**.
+- Visual Bible/master character reference: belum dibuat dan belum dikunci.
+
+## Dokumen aktif
+- [Concept Breakdown V0.1](E01_CONCEPT_BREAKDOWN_V0.1.md)
+- [Script & Voice-over V0.1](E01_SCRIPT_VO_V0.1.md)
+- [Decision & Approval Log](E01_DECISIONS_LOG.md)
 
 ## Isi folder
 Gunakan file dengan awalan konsisten:
@@ -27,7 +34,7 @@ Terapkan **MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF**. Untuk 
 - Semua klip Google Flow maksimal 8 detik dan format master 9:16.
 
 ## Ringkasan episode
-Tokoh menunda tidur dari pukul 21.00 hingga 03.00; edukasi bedtime procrastination.
+Tokoh menunda pergi tidur dari pukul 21.00 hingga 03.00; edukasi *bedtime procrastination*.
 
 ## Approval log
 Catat tanggal, keputusan, versi file, dan status persetujuan di `E01_DECISIONS_LOG.md`.
