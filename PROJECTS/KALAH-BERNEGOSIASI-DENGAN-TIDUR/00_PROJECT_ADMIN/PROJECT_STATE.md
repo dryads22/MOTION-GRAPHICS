@@ -23,32 +23,30 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. Perbarui setiap kali
 9. Jangan menganggap draft sebagai hasil yang sudah disetujui.
 
 ## Struktur episode
-- `EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/` — aktif; breakdown V0.1 menunggu persetujuan.
+- `EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/` — aktif; konsep V0.1 disetujui, script/VO V0.1 menunggu persetujuan.
 - `EPISODES/EP02_SATU-VIDEO-LAGI/`
 - `EPISODES/EP03_LIMA-MENIT-YANG-TIDAK-PERNAH-LIMA-MENIT/`
 - `EPISODES/EP04_ALARM-YANG-SELALU-KALAH/`
 - `EPISODES/EP05_GENCATAN-SENJATA-DENGAN-TIDUR/`
 
-Setiap folder episode memiliki README indeks. Tambahkan script, visual direction, storyboard, prompt, media, dan deliverable ke folder episode terkait saat fase tersebut dimulai. Folder aset seperti KEYFRAMES/ dan GENERATED_MEDIA/ dibuat ketika ada aset nyata untuk disimpan.
-
 ## Status checkpoint — 2026-12-07
 - Brief proyek: tersedia.
-- Research notes awal: tersedia; klaim harus diverifikasi lagi pada sumber primer sebelum script final.
-- Episode map V0.1: proposal awal, belum disetujui.
-- Episode 1 breakdown V0.1: tersimpan di folder Episode 1, draft konsep, belum disetujui.
-- Folder Episode 1–5: tersedia, masing-masing memiliki README.
-- Script final: belum dibuat.
-- Visual Bible/master character reference: belum dibuat dan belum dikunci.
+- Research notes awal: tersedia; sumber utama untuk definisi bedtime procrastination telah diverifikasi.
+- Episode map V0.1: proposal awal lintas-episode, belum disetujui secara keseluruhan.
+- Episode 1 breakdown V0.1: **disetujui pengguna**.
+- Episode 1 script/VO V0.1: dibuat dan menunggu persetujuan pengguna.
+- Master character reference / Visual Bible: belum dibuat dan belum dikunci.
 - Storyboard/keyframes: belum dibuat.
 - Prompt Google Flow: belum dibuat.
 - Produksi media: belum dimulai.
 
 ## Langkah berikutnya
-1. Minta persetujuan atau revisi Episode 1 Breakdown V0.1.
-2. Setelah konsep Episode 1 disetujui, buat script dan VO 60 detik; jangan membuat storyboard sebelum script/arah visual melewati approval gate.
-3. Kembangkan Visual Bible dan master character reference yang berlaku untuk semua episode; minta persetujuan pengguna sebelum mengunci.
-4. Catat semua approval dan perubahan dalam folder episode serta file continuity log.
-5. Lanjutkan satu fase pada satu waktu.
+1. Minta persetujuan atau revisi script/VO Episode 1 V0.1.
+2. Setelah script disetujui, kembangkan Visual Bible dan master character reference lintas-episode; minta persetujuan sebelum mengunci.
+3. Lanjutkan storyboard/keyframes hanya setelah script dan visual direction melewati approval gate.
+4. Buat prompt Google Flow setelah storyboard/keyframes disetujui; setiap klip maksimal 8 detik.
+5. Catat semua approval dan perubahan dalam folder episode serta log keputusan.
+6. Lanjutkan satu fase pada satu waktu.
 
 ## Protokol update
 Setelah setiap milestone:
