@@ -32,20 +32,21 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 - Episode map V0.1: proposal lintas-episode, belum disetujui secara keseluruhan.
 - Episode 1 breakdown V0.1: **disetujui pengguna**.
 - Episode 1 script/VO V0.1: **disetujui dan dikunci pengguna**; acuan produksi.
-- Visual Bible V0.1: proposal lintas-episode dibuat di `04_VISUAL_BIBLE/VISUAL_BIBLE_V0.1.md`; menunggu persetujuan/revisi.
-- Character ID sementara: SLEEPER_01; belum final/locked.
-- Master character reference: belum dibuat.
+- Visual Bible V0.1: arah gender/usia karakter (pria, 28–32 tahun) disetujui pengguna; detail desain dan Visual Bible masih menunggu approval.
+- Character ID sementara: SLEEPER_01; desain wajah/rambut/proporsi/wardrobe diajukan dalam `04_VISUAL_BIBLE/SLEEPER_01_CHARACTER_REFERENCE_PROPOSAL_V0.1.md`; belum locked.
+- Master character reference: preview proposal dibuat di percakapan; belum disetujui atau dikunci dan belum disimpan sebagai master di GitHub.
 - Environment/prop master references: belum dibuat.
 - Storyboard/keyframes: belum dibuat.
 - Prompt Google Flow: belum dibuat.
 - Produksi media: belum dimulai.
 
 ## Langkah berikutnya
-1. Minta pengguna meninjau Visual Bible V0.1, terutama profil karakter sementara, gender/usia tampak, wardrobe, dan arah kamar.
-2. Setelah persetujuan profil, buat master character reference dan minta approval sebelum dikunci.
-3. Buat environment/prop references dan kunci Visual Bible V1.0.
-4. Setelah Visual Bible disetujui, lanjutkan storyboard/keyframes Episode 1.
-5. Buat prompt Flow setelah storyboard/keyframes disetujui; setiap klip maksimal 8 detik.
+1. Minta pengguna meninjau preview `SLEEPER_01` dan proposal detail identitas/wardrobe.
+2. Setelah desain karakter disetujui, kunci master character reference.
+3. Buat environment/prop references dan minta approval.
+4. Kunci Visual Bible V1.0.
+5. Setelah Visual Bible disetujui, lanjutkan storyboard/keyframes Episode 1.
+6. Buat prompt Flow setelah storyboard/keyframes disetujui; setiap klip maksimal 8 detik.
 
 ## Protokol checkpoint
 Setiap milestone harus memperbarui status approval, file terkait, keputusan continuity, dan langkah berikutnya; lalu commit ke GitHub.
