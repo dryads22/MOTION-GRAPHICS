@@ -12,6 +12,30 @@ Project video baru. Folder ini menampung seluruh dokumen dan aset produksi khusu
 - **Payoff:** jawab pertanyaan utama dan tuntaskan janji cerita.
 - **Next-episode teaser:** hanya untuk serial; letakkan setelah payoff dan jangan mengorbankan penyelesaian episode ini.
 
+
+## Sistem folder per episode dan kelanjutan lintas akun
+
+Mulai sekarang, **setiap episode memiliki satu folder induk** di `EPISODES/`. Semua materi episode tersebut disimpan di foldernya sendiri, dengan penamaan file berawalan E01–E05. Jangan menyebarkan naskah, storyboard, prompt, dan catatan produksi episode ke folder episode lain.
+
+- [Episode 1 — Besok Aku Tidur Tepat Waktu](EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/README.md)
+- [Episode 2 — Satu Video Lagi](EPISODES/EP02_SATU-VIDEO-LAGI/README.md)
+- [Episode 3 — Lima Menit yang Tidak Pernah Lima Menit](EPISODES/EP03_LIMA-MENIT-YANG-TIDAK-PERNAH-LIMA-MENIT/README.md)
+- [Episode 4 — Alarm yang Selalu Kalah](EPISODES/EP04_ALARM-YANG-SELALU-KALAH/README.md)
+- [Episode 5 — Gencatan Senjata dengan Tidur](EPISODES/EP05_GENCATAN-SENJATA-DENGAN-TIDUR/README.md)
+
+### Pemanggilan dari chat atau akun lain
+
+Ketik:
+
+> Lanjutkan project **KALAH BERNEGOSIASI DENGAN TIDUR** dari GitHub. Baca PROJECT_STATE.md dan RESUME_INSTRUCTIONS.md, lalu lanjutkan dari checkpoint terakhir.
+
+Asisten harus membaca:
+- [PROJECT_STATE.md](00_PROJECT_ADMIN/PROJECT_STATE.md) — status terakhir dan langkah berikutnya.
+- [RESUME_INSTRUCTIONS.md](00_PROJECT_ADMIN/RESUME_INSTRUCTIONS.md) — protokol pemulihan konteks lintas chat/akun.
+- Master Prompt V1.0 di README root repository.
+
+GitHub menjadi sumber kebenaran proyek. Akun baru tetap harus memiliki akses ke repository dan koneksi GitHub yang sesuai; nama folder saja tidak memberikan akses atau memindahkan riwayat chat.
+
 ## Struktur folder
 - `00_PROJECT_ADMIN/` — status, keputusan, dan dokumen kendali.
 - `01_BRIEF_RESEARCH/` — brief, target penonton, riset, sumber, dan fact-check.
