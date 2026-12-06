@@ -7,7 +7,7 @@
 - **Tujuan:** Edukasi dan hiburan.
 - **Target penonton:** Umum.
 - **Platform:** YouTube Shorts, TikTok, Instagram Reels.
-- **Durasi target:** ±1 menit 30 detik per episode.
+- **Durasi target:** ±1 menit (60 detik) per episode.
 - **Format:** Vertikal 9:16.
 - **Gaya visual:** 3D cinematic realistis.
 - **Platform AI video:** Google Flow.
@@ -56,7 +56,7 @@ Penonton akan:
 ## 7. Batasan teknis produksi
 - Rasio seluruh master: 9:16.
 - Setiap klip Google Flow: maksimal 8 detik.
-- Durasi 90 detik berarti sekitar 12–14 klip per episode, dengan ruang untuk opening, jeda komedi, transisi, dan ending.
+- Durasi 60 detik dirancang menjadi sekitar 8–9 klip per episode. Setiap klip maksimal 8 detik; total durasi klip harus disusun agar hasil edit mendekati 60 detik, termasuk ruang untuk transisi dan jeda.
 - Teks layar penting, subtitle, jam, dan angka spesifik sebaiknya ditambahkan saat editing agar akurat.
 - Rencanakan kesinambungan pose, posisi tokoh, properti, arah cahaya, dan gerakan antar-klip.
 
@@ -68,6 +68,7 @@ Payoff episode berjalan harus tuntas sebelum teaser episode berikutnya. Teaser t
 
 ## 9. Status
 - Brief berdasarkan arahan pengguna: **terisi**.
+- Durasi per episode: **60 detik**.
 - Riset: **sedang dikembangkan dan perlu ditinjau**.
 - Konsep lima episode: **proposal awal, menunggu persetujuan**.
 - Script, storyboard, keyframe, dan prompt Google Flow: **belum dibuat**.
