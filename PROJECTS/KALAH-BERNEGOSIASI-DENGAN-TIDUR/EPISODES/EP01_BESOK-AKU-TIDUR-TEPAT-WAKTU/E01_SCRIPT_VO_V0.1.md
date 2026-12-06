@@ -1,7 +1,7 @@
 # EPISODE 01 — SCRIPT & VOICE-OVER V0.1
 
 **Judul:** Besok Aku Tidur Tepat Waktu  
-**Status:** Draft script/VO — menunggu persetujuan pengguna  
+**Status:** APPROVED / LOCKED oleh pengguna pada 2026-12-07 — V0.1 menjadi acuan produksi; perubahan berikutnya harus menggunakan versi revisi  
 **Durasi target:** 60 detik  
 **Format:** 9:16 vertikal  
 **Gaya:** 3D cinematic realistis  
