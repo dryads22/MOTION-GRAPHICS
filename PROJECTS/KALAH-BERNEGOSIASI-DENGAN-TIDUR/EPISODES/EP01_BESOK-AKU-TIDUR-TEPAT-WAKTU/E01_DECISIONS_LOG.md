@@ -9,7 +9,8 @@
 | 2026-12-07 | Script/VO Episode 1 | Pengguna memberi instruksi “Lock dan lanjut”; E01_SCRIPT_VO_V0.1.md dikunci sebagai acuan produksi. | Approved / Locked |
 | 2026-12-07 | Akurasi istilah | Visual pembuka menunjukkan tokoh menunda pergi tidur, bukan sekadar tidak bisa tertidur setelah sudah di kasur. | Catatan continuity |
 | 2026-12-07 | Visual Bible | Proposal lintas-episode V0.1 dibuat di folder proyek 04_VISUAL_BIBLE. | Menunggu review |
-| 2026-12-07 | Karakter | SLEEPER_01 hanya Character ID sementara; profil, wajah, gender, dan usia tampak belum disetujui. | Belum dikunci |
+| 2026-12-07 | Karakter — gender/usia | Pengguna menyetujui karakter pria dengan usia tampak 28–32 tahun. | Approved (hanya gender/usia) |
+| 2026-12-07 | Karakter — desain visual | Preview awal SLEEPER_01 dan proposal detail wajah/rambut/proporsi/wardrobe dibuat; menunggu review pengguna. | Proposal; belum locked |
 | 2026-12-07 | Environment/props | ENV_BEDROOM_01 dan PROP IDs adalah nama kerja; belum ada master reference yang dikunci. | Belum dikunci |
 
 ## Dokumen terkait
