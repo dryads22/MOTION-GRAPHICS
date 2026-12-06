@@ -1,7 +1,7 @@
 # EPISODE MAP V0.1 — 5 EPISODE
 
 Status: **proposal awal, belum disetujui**  
-Format tiap episode: ±90 detik, vertikal 9:16, 3D cinematic realistis.  
+Format tiap episode: **±60 detik (1 menit)**, vertikal 9:16, 3D cinematic realistis.  
 Formula: **Mystery → Context → Discovery → Aha Moment → Payoff → Next-episode teaser**.
 
 Tokoh utama dan kesinambungan visual akan dikembangkan setelah konsep serial disetujui.
@@ -75,4 +75,5 @@ Satu tokoh terjebak dalam siklus malam-pagi: berniat tidur tepat waktu, tergoda 
 - Humor muncul dari negosiasi absurd tokoh dengan dirinya sendiri.
 - Edukasi harus akurat dan tidak menghakimi.
 - Hindari membuat lima episode terasa seperti satu video yang dipotong-potong; masing-masing harus punya payoff yang memuaskan.
-- Rencana 12–14 klip per episode akan dibuat saat storyboard, setelah konsep disetujui.
+- Rencana produksi: sekitar **8–9 klip per episode**, masing-masing maksimal 8 detik di Google Flow. Durasi final disusun mendekati 60 detik melalui editing.
+- Alokasi waktu narasi dan visual untuk setiap beat akan dirinci pada tahap script dan storyboard agar lima tahap cerita serta payoff dan teaser tetap terbaca dalam durasi singkat.
