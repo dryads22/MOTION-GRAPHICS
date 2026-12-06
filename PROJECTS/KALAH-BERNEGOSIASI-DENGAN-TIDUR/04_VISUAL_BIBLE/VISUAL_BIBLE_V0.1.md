@@ -1,6 +1,6 @@
 # VISUAL BIBLE V0.1 — KALAH BERNEGOSIASI DENGAN TIDUR
 
-**Status:** PROPOSAL VISUAL — menunggu persetujuan pengguna  
+**Status:** PROPOSAL VISUAL — arah gender/usia karakter disetujui; desain visual detail dan Visual Bible masih menunggu persetujuan  
 **Cakupan:** seluruh lima episode  
 **Target produksi:** 9:16 vertikal, 3D cinematic realistis, Google Flow (maks. 8 detik/klip)  
 **Prinsip:** satu identitas karakter utama yang sama di seluruh serial.
@@ -22,14 +22,14 @@
 **SLEEPER_01** (nama kerja; dapat diganti setelah disetujui).
 
 ### Rekomendasi desain awal
-- Satu orang dewasa muda, tampak sekitar 28–32 tahun.
+- Satu karakter pria dewasa muda, usia tampak sekitar 28–32 tahun. **Arah gender dan rentang usia ini disetujui pengguna pada 2026-12-07.**
 - Rupa sehari-hari yang relatable, bukan model fashion atau figur komedi ekstrem.
 - Bentuk wajah, warna kulit, tekstur rambut, tinggi, proporsi tubuh, dan ciri khas harus ditentukan serta dikunci melalui satu master reference yang disetujui.
 - Ekspresi dasar: mudah mengantuk, sedikit terdistraksi, ekspresif melalui mata dan gerakan kecil; tidak dibuat berlebihan.
 - Wardrobe malam: pakaian rumah/piyama sederhana dengan warna solid, tanpa logo atau pola ramai. Satu set wardrobe dasar yang konsisten lintas episode; variasi hanya bila alur waktu atau cerita mengharuskannya dan disetujui.
 - Siluet dan ciri khas visual harus mudah dikenali pada medium shot maupun close-up.
 
-**Catatan:** usia tampak dan gender di atas adalah rekomendasi kreatif, bukan keputusan final. Detail wajah dan tubuh tidak boleh ditebak atau diklaim telah dikunci. Pengguna perlu menyetujui atau mengubah profil ini sebelum master character reference dibuat.
+**Catatan persetujuan:** pengguna menyetujui karakter pria dengan usia tampak 28–32 tahun pada 2026-12-07. Detail wajah, rambut, warna kulit, proporsi tubuh, ciri khas, dan wardrobe spesifik pada lembar referensi tetap merupakan usulan desain yang harus ditinjau. Belum ada identitas visual yang dikunci.
 
 ## 3. Environment utama — kamar tidur
 
@@ -105,17 +105,17 @@ Setelah desain kamar disetujui, siapkan:
 
 ## 9. Pipeline visual berikutnya
 
-1. Pengguna meninjau dan menyetujui/merevisi profil karakter sementara.
-2. Tetapkan Character ID final dan spesifikasi identitas visual.
-3. Buat master character reference; pengguna menyetujui sebelum dikunci.
+1. Arah gender dan usia karakter (pria, 28–32 tahun) disetujui pengguna.
+2. Tinjau usulan detail identitas visual pada `SLEEPER_01_CHARACTER_REFERENCE_PROPOSAL_V0.1.md`.
+3. Setelah pengguna menyetujui desain karakter, kunci master character reference.
 4. Buat environment dan prop master reference.
 5. Kunci Visual Bible V1.0 dan catat checksum/link referensi di continuity log.
 6. Baru setelah itu mulai storyboard dan keyframe Episode 1.
 
 ## 10. Keputusan yang masih menunggu pengguna
 
-- [ ] Persetujuan/revisi Character ID dan profil karakter sementara.
-- [ ] Persetujuan/revisi gender dan usia tampak.
+- [ ] Persetujuan detail desain karakter dan Character ID final (SLEEPER_01 masih nama kerja).
+- [x] Persetujuan gender dan usia tampak: pria, 28–32 tahun (2026-12-07).
 - [ ] Persetujuan arah wardrobe malam.
 - [ ] Persetujuan gaya kamar tidur dan palet visual.
 - [ ] Persetujuan pembuatan master character reference.
