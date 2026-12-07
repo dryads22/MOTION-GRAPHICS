@@ -10,7 +10,7 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 - Folder proyek: `PROJECTS/KALAH-BERNEGOSIASI-DENGAN-TIDUR/`
 
 ## Aturan wajib
-1. Setiap episode mengikuti **MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF**.
+1. Setiap episode mengikuti **MCDAP Framework (Mystery → Context → Discovery → Aha Moment → Payoff)**, kerangka lima tahap internal proyek.
 2. Payoff selesai sebelum next-episode teaser.
 3. Satu karakter utama konsisten di seluruh lima episode.
 4. Jangan mulai produksi visual final sebelum master character reference dan Visual Bible disetujui.
@@ -30,6 +30,7 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 ## Status checkpoint — 2026-12-07
 - Brief dan research notes awal: tersedia.
 - Episode map V0.1: proposal lintas-episode, belum disetujui secara keseluruhan.
+- Storytelling: nama kerangka lima tahap ditetapkan sebagai **MCDAP Framework**; teaser hanya setelah payoff.
 - Episode 1 breakdown V0.1: **disetujui pengguna**.
 - Episode 1 script/VO V0.1: **disetujui dan dikunci pengguna**; acuan produksi.
 - Visual Bible V0.1: arah gender/usia karakter (pria, 28–32 tahun) disetujui pengguna; detail desain dan Visual Bible masih menunggu approval.
