@@ -12,20 +12,19 @@ Nama kerja formula inti serial ini adalah **MCDAP Framework (Mystery → Context
 4. **Aha Moment** — mengungkap pemahaman atau insight utama.
 5. **Payoff** — memberi jawaban dan penyelesaian yang memuaskan.
 
-### Tahap tambahan: Engagement Bridge (CTA + Next-Episode Teaser)
+### Tahap tambahan: Engagement Bridge (Next-Episode Hook + CTA + Return Invitation)
 
-Setelah payoff, setiap episode menutup dengan **Engagement Bridge**, yaitu beat penutup yang menggabungkan ajakan interaksi dan teaser/invitasi episode berikutnya. Tahap ini beririsan dengan teaser, bukan segmen panjang terpisah.
+Setelah payoff, setiap episode menutup dengan **Engagement Bridge**. Ini satu beat penutup yang beririsan dengan teaser dan memiliki tiga elemen:
 
-Isi beat penutup:
-- Ajak penonton melakukan tindakan yang relevan: like, comment, share, subscribe, atau follow.
-- Bila cocok, ajukan pertanyaan spesifik untuk memancing komentar, bukan sekadar meminta komentar secara umum.
-- Undang penonton untuk kembali/bertemu di episode berikutnya.
-- Kaitkan teaser dengan topik episode selanjutnya.
-- Gunakan bahasa singkat, natural, hangat, dan tidak terasa memaksa. Tidak harus menyebut semua CTA sekaligus; pilih satu atau dua CTA yang paling relevan untuk tiap episode.
+1. **Next-Episode Hook** — memberi petunjuk, pertanyaan, konflik, atau cuplikan ide dari video berikutnya agar penonton penasaran. Hook harus spesifik pada topik episode selanjutnya, bukan cliffhanger yang menggantungkan penyelesaian episode saat ini.
+2. **Engagement CTA** — mengajak penonton like, comment, share, subscribe, atau follow. Pilih satu atau dua ajakan yang paling relevan; jangan membacakan seluruh daftar secara mekanis. Jika cocok, gunakan pertanyaan spesifik untuk memancing komentar.
+3. **Return Invitation** — mengajak penonton bertemu kembali/menonton episode berikutnya.
 
-**Urutan final:** MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF → ENGAGEMENT BRIDGE (CTA + NEXT-EPISODE TEASER).
+Gunakan bahasa singkat, natural, hangat, dan tidak memaksa. Ketiga elemen dapat dirangkai dalam satu atau dua kalimat dan/atau dibagi antara VO, dialog tokoh, serta teks layar.
 
-**Aturan penting:** payoff harus benar-benar selesai sebelum CTA/teaser. Jangan membuat cliffhanger yang membatalkan penyelesaian episode. Seluruh episode tetap berdurasi target 60 detik; CTA dan teaser berbagi waktu pada beat penutup, sehingga tidak boleh membuat durasi membengkak.
+**Urutan final:** MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF → **ENGAGEMENT BRIDGE (NEXT-EPISODE HOOK + CTA + RETURN INVITATION)**.
+
+**Aturan penting:** payoff harus benar-benar selesai sebelum Engagement Bridge. Jangan membuat cliffhanger yang membatalkan penyelesaian episode. Engagement Bridge berbagi slot waktu penutup dalam target 60 detik; jaga singkat dan padat agar tidak mengorbankan payoff.
 
 ## Episode
 - [Episode 1 — Besok Aku Tidur Tepat Waktu](EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/README.md)
