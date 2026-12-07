@@ -33,19 +33,18 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 - Storytelling: MCDAP diperluas dengan **Engagement Bridge (Next-Episode Hook + CTA + Return Invitation)**. Hook memancing penasaran tentang video selanjutnya; CTA dipilih seperlunya; penonton diajak kembali. Payoff episode berjalan harus tetap tuntas dan durasi total 60 detik.
 - Episode 1 breakdown V0.1: **disetujui pengguna**.
 - Episode 1 script/VO V0.1: **disetujui dan dikunci pengguna**; acuan produksi.
-- Visual Bible V0.1: arah gender/usia karakter (pria, 28–32 tahun) disetujui pengguna; detail desain dan Visual Bible masih menunggu approval.
-- Character ID sementara: SLEEPER_01; desain wajah/rambut/proporsi/wardrobe diajukan dalam `04_VISUAL_BIBLE/SLEEPER_01_CHARACTER_REFERENCE_PROPOSAL_V0.1.md`; belum locked.
-- Master character reference: preview proposal dibuat di percakapan; belum disetujui atau dikunci dan belum disimpan sebagai master di GitHub.
+- Visual Bible V0.1: arah desain dasar SLEEPER_01 disetujui pengguna untuk dilanjutkan pada 2026-12-07 (pria 28–32 tahun; rambut hitam tebal sedikit bergelombang; rona kulit natural medium-light; proporsi natural sedikit ramping; kaus biru baja dan celana lounge abu-abu arang). Persetujuan ini belum mengunci file master image final maupun keseluruhan Visual Bible.
+- Character ID kerja: SLEEPER_01; arah desain dasar disetujui untuk diteruskan. Lembar master bersih masih perlu ditetapkan dan diarsipkan; jangan anggap tulisan “LOCKED” yang tertanam pada gambar AI sebagai status persetujuan.
+- Master character reference: preview dibuat di percakapan; arah desain dasarnya disetujui untuk diteruskan, tetapi master image final belum ditetapkan dan belum disimpan ke GitHub.
 - Environment/prop master references: belum dibuat.
 - Storyboard/keyframes: belum dibuat.
 - Prompt Google Flow: belum dibuat.
 - Produksi media: belum dimulai.
 
 ## Langkah berikutnya
-1. Minta pengguna meninjau preview `SLEEPER_01` dan proposal detail identitas/wardrobe.
-2. Setelah desain karakter disetujui, kunci master character reference.
-3. Buat environment/prop references dan minta approval.
-4. Kunci Visual Bible V1.0.
+1. Tetapkan satu lembar gambar bersih sebagai `SLEEPER_01 MASTER CHARACTER REFERENCE V1.0` dan arsipkan ke GitHub.
+2. Buat environment/prop references `ENV_BEDROOM_01` dan minta approval pengguna.
+3. Kunci Visual Bible V1.0 setelah karakter, environment, dan props disetujui.
 5. Setelah Visual Bible disetujui, lanjutkan storyboard/keyframes Episode 1.
 6. Buat prompt Flow setelah storyboard/keyframes disetujui; setiap klip maksimal 8 detik.
 
