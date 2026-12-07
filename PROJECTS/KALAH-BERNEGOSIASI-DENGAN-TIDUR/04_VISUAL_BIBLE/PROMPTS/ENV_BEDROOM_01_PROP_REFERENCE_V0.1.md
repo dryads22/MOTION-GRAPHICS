@@ -1,0 +1,19 @@
+# PROMPT — ENV_BEDROOM_01 PROP REFERENCE V0.1
+
+**Asset:** Bedroom prop reference sheet  
+**Prop IDs:** PROP_PHONE_01, PROP_CLOCK_01, PROP_CHARGER_01, PROP_BEDSIDE_01, PROP_LAMP_01  
+**Status:** Direction proposed for production continuity; final prop approval is tracked separately.
+
+## Generation prompt
+Create a polished professional 3D prop reference board for “KALAH BERNEGOSIASI DENGAN TIDUR”, titled “PROP REFERENCE SHEET — ENV_BEDROOM_01”. On a dark neutral studio background, present five clearly separated, individually labeled product-style render panels: (1) PROP_PHONE_01, a simple modern black smartphone with a dark screen; (2) PROP_CLOCK_01, a compact black rectangular digital alarm clock with an unlit dark display; (3) PROP_CHARGER_01, a simple white wall charger with a neatly coiled white cable; (4) PROP_BEDSIDE_01, a compact two-drawer walnut bedside table with understated dark handles; and (5) PROP_LAMP_01, a simple bedside table lamp with a warm amber glowing fabric shade and wood-toned base.
+
+Use consistent scale cues, realistic materials, controlled soft cinematic studio lighting, subtle reflections, crisp silhouettes, and a cohesive photorealistic 3D render style. Each object should be fully visible, isolated in its own panel, and easy to recognize. Keep the designs simple and repeatable for animation continuity. Do not add brand logos or readable screen text.
+
+## Continuity constraints
+- Each prop keeps the same silhouette, color, material, and proportions in every episode.
+- Phone screen content and clock digits may change in the edit/story, but the physical design stays fixed.
+- Walnut bedside table and lamp remain consistent with ENV_BEDROOM_01.
+- No brand names, logos, or fabricated product specifications.
+
+## Output note
+Use as a prop design reference only. Embedded labels are not a source of additional canon. The generated image file must be stored separately as a binary asset once a verified upload route is available.
