@@ -10,8 +10,8 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 - Folder proyek: `PROJECTS/KALAH-BERNEGOSIASI-DENGAN-TIDUR/`
 
 ## Aturan wajib
-1. Setiap episode mengikuti **MCDAP Framework (Mystery → Context → Discovery → Aha Moment → Payoff)**, kerangka lima tahap internal proyek.
-2. Payoff selesai sebelum next-episode teaser.
+1. Setiap episode mengikuti **MCDAP + Engagement Bridge**: Mystery → Context → Discovery → Aha Moment → Payoff → Engagement Bridge (CTA + Next-Episode Teaser).
+2. Payoff utama harus selesai sebelum CTA/teaser; Engagement Bridge menggabungkan ajakan like/comment/share/subscribe/follow yang relevan dengan undangan kembali di episode berikutnya.
 3. Satu karakter utama konsisten di seluruh lima episode.
 4. Jangan mulai produksi visual final sebelum master character reference dan Visual Bible disetujui.
 5. Setiap klip Google Flow maksimal 8 detik.
@@ -30,7 +30,7 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 ## Status checkpoint — 2026-12-07
 - Brief dan research notes awal: tersedia.
 - Episode map V0.1: proposal lintas-episode, belum disetujui secara keseluruhan.
-- Storytelling: nama kerangka lima tahap ditetapkan sebagai **MCDAP Framework**; teaser hanya setelah payoff.
+- Storytelling: MCDAP diperluas dengan **Engagement Bridge (CTA + Next-Episode Teaser)** sebagai beat penutup terintegrasi. CTA dipilih seperlunya, natural, dan tidak mengganggu payoff atau batas 60 detik.
 - Episode 1 breakdown V0.1: **disetujui pengguna**.
 - Episode 1 script/VO V0.1: **disetujui dan dikunci pengguna**; acuan produksi.
 - Visual Bible V0.1: arah gender/usia karakter (pria, 28–32 tahun) disetujui pengguna; detail desain dan Visual Bible masih menunggu approval.
