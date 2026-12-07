@@ -2,9 +2,9 @@
 
 Serial edukasi-hiburan tentang kebiasaan manusia menunda tidur dan bernegosiasi dengan alarm.
 
-## Storytelling framework wajib — MCDAP Framework
+## Storytelling framework wajib — MCDAP + Engagement Bridge
 
-Nama kerja resmi formula serial ini adalah **MCDAP Framework (Mystery → Context → Discovery → Aha Moment → Payoff)** atau **5-Stage Storytelling Framework**. MCDAP adalah nama internal/deskriptif untuk kerangka produksi proyek, bukan klaim sebagai teori akademis baku.
+Nama kerja formula inti serial ini adalah **MCDAP Framework (Mystery → Context → Discovery → Aha Moment → Payoff)**. MCDAP adalah nama internal/deskriptif untuk kerangka produksi proyek, bukan klaim sebagai teori akademis baku.
 
 1. **Mystery** — membuka pertanyaan atau kontradiksi yang memancing rasa ingin tahu.
 2. **Context** — memberi konteks dan tujuan agar situasi dipahami.
@@ -12,7 +12,20 @@ Nama kerja resmi formula serial ini adalah **MCDAP Framework (Mystery → Contex
 4. **Aha Moment** — mengungkap pemahaman atau insight utama.
 5. **Payoff** — memberi jawaban dan penyelesaian yang memuaskan.
 
-Setiap episode wajib menjalankan kelima tahap secara berurutan. Payoff utama harus selesai sebelum next-episode teaser; teaser ditempatkan setelah payoff dan tidak boleh melemahkan penyelesaian episode.
+### Tahap tambahan: Engagement Bridge (CTA + Next-Episode Teaser)
+
+Setelah payoff, setiap episode menutup dengan **Engagement Bridge**, yaitu beat penutup yang menggabungkan ajakan interaksi dan teaser/invitasi episode berikutnya. Tahap ini beririsan dengan teaser, bukan segmen panjang terpisah.
+
+Isi beat penutup:
+- Ajak penonton melakukan tindakan yang relevan: like, comment, share, subscribe, atau follow.
+- Bila cocok, ajukan pertanyaan spesifik untuk memancing komentar, bukan sekadar meminta komentar secara umum.
+- Undang penonton untuk kembali/bertemu di episode berikutnya.
+- Kaitkan teaser dengan topik episode selanjutnya.
+- Gunakan bahasa singkat, natural, hangat, dan tidak terasa memaksa. Tidak harus menyebut semua CTA sekaligus; pilih satu atau dua CTA yang paling relevan untuk tiap episode.
+
+**Urutan final:** MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF → ENGAGEMENT BRIDGE (CTA + NEXT-EPISODE TEASER).
+
+**Aturan penting:** payoff harus benar-benar selesai sebelum CTA/teaser. Jangan membuat cliffhanger yang membatalkan penyelesaian episode. Seluruh episode tetap berdurasi target 60 detik; CTA dan teaser berbagi waktu pada beat penutup, sehingga tidak boleh membuat durasi membengkak.
 
 ## Episode
 - [Episode 1 — Besok Aku Tidur Tepat Waktu](EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/README.md)
