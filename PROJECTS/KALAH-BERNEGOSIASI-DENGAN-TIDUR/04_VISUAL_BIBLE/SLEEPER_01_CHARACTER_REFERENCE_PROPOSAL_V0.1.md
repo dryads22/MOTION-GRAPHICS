@@ -1,6 +1,6 @@
 # SLEEPER_01 — CHARACTER REFERENCE PROPOSAL V0.1
 
-**Status:** DRAFT VISUAL — menunggu persetujuan desain karakter  
+**Status:** ARAH DESAIN DASAR DISETUJUI UNTUK DILANJUTKAN — 2026-12-07; master image final belum ditetapkan  
 **Project:** KALAH BERNEGOSIASI DENGAN TIDUR  
 **Character ID:** SLEEPER_01 (sementara)  
 **Tanggal dibuat:** 2026-12-07
@@ -10,7 +10,7 @@
 - Usia tampak: 28–32 tahun.
 - Karakter yang sama harus dipertahankan di seluruh lima episode.
 
-Persetujuan ini hanya mencakup gender dan rentang usia. Detail visual di bawah adalah usulan desain, belum dikunci.
+Pada 2026-12-07, pengguna memberi instruksi “Lanjut” setelah melihat preview dan rangkuman spesifikasi. Instruksi ini diperlakukan sebagai persetujuan untuk meneruskan arah desain dasar SLEEPER_01 sebagaimana dirangkum: pria 28–32 tahun, rambut hitam tebal sedikit bergelombang, rona kulit natural medium-light, proporsi tubuh natural sedikit ramping, kaus biru baja, dan celana lounge abu-abu arang. Master image final tetap belum ditetapkan atau dikunci.
 
 ## 2. Usulan identitas visual untuk ditinjau
 - Wajah: proporsi natural, bentuk cenderung oval, fitur sehari-hari dan mudah dikenali.
@@ -43,13 +43,13 @@ Setelah pengguna menyetujui dan master reference ditetapkan:
 - perubahan wardrobe hanya jika memang dibutuhkan alur dan disetujui.
 
 ## 5. Approval checklist
-- [ ] Wajah dan fitur identitas disetujui.
-- [ ] Rambut disetujui.
-- [ ] Rona kulit disetujui.
-- [ ] Proporsi tubuh disetujui.
-- [ ] Wardrobe biru baja + abu-abu arang disetujui atau direvisi.
-- [ ] Lembar referensi disetujui sebagai master.
+- [x] Arah wajah dan fitur identitas disetujui untuk diteruskan berdasarkan preview.
+- [x] Rambut hitam tebal sedikit bergelombang disetujui sebagai arah desain.
+- [x] Rona kulit natural medium-light disetujui sebagai arah desain.
+- [x] Proporsi tubuh natural sedikit ramping disetujui sebagai arah desain.
+- [x] Wardrobe kaus biru baja + celana lounge abu-abu arang disetujui sebagai arah desain.
+- [ ] Tetapkan satu lembar referensi bersih sebagai master image V1.0.
 - [ ] File gambar master disimpan di GitHub setelah final.
 
 ## 6. Next step
-Minta pengguna meninjau preview karakter. Setelah revisi (jika ada) dan persetujuan eksplisit, tetapkan sebagai SLEEPER_01 MASTER CHARACTER REFERENCE V1.0. Jangan mulai storyboard/keyframe final sebelum master character dan Visual Bible disetujui.
+Arah desain dasar karakter disetujui untuk dilanjutkan. Berikutnya tetapkan satu gambar master bersih sebagai SLEEPER_01 MASTER CHARACTER REFERENCE V1.0 dan arsipkan ke GitHub. Lalu buat environment/prop references untuk ditinjau. Jangan mulai storyboard/keyframe final sebelum Visual Bible lengkap disetujui.
