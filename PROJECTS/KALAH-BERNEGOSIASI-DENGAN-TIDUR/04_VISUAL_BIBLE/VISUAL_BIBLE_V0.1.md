@@ -1,11 +1,11 @@
 # VISUAL BIBLE V0.1 — KALAH BERNEGOSIASI DENGAN TIDUR
 
-**Status:** PROPOSAL VISUAL — arah gender/usia karakter disetujui; desain visual detail dan Visual Bible masih menunggu persetujuan  
+**Status:** PROPOSAL VISUAL — arah desain dasar karakter dan arah environment disetujui untuk dilanjutkan; master references dan persetujuan Visual Bible final masih diperlukan  
 **Cakupan:** seluruh lima episode  
 **Target produksi:** 9:16 vertikal, 3D cinematic realistis, Google Flow (maks. 8 detik/klip)  
 **Prinsip:** satu identitas karakter utama yang sama di seluruh serial.
 
-> Dokumen ini adalah rancangan awal untuk ditinjau. Belum ada desain karakter, wajah, wardrobe, atau environment yang dikunci. Jangan menghasilkan keyframe/klip final sebelum pengguna menyetujui rancangan karakter dan Visual Bible.
+> Dokumen ini adalah rancangan awal. Arah desain dasar SLEEPER_01 dan arah environment ENV_BEDROOM_01 telah disetujui pengguna untuk dilanjutkan, tetapi master image bersih, prop references, dan Visual Bible final belum dikunci. Jangan menghasilkan keyframe/klip final sebelum seluruh master references dan Visual Bible disetujui.
 
 ## 1. Arah visual serial
 
@@ -33,8 +33,8 @@
 
 ## 3. Environment utama — kamar tidur
 
-### ENV_BEDROOM_01 (nama kerja)
-- Kamar tidur kontemporer yang sederhana, nyaman, dan cukup personal.
+### ENV_BEDROOM_01 (arah desain disetujui; master reference belum dikunci)
+- Kamar tidur kontemporer yang sederhana, nyaman, dan cukup personal. Preview yang disetujui sebagai arah: ranjang dengan headboard gelap, meja samping kayu, lampu meja amber, jendela dengan tirai/blinds dan pemandangan kota malam, rak dinding, tanaman, serta dekorasi dinding minimal.
 - Tempat tidur, meja samping, lampu tidur, ponsel, charger, dan jam digital menjadi elemen berulang.
 - Tata letak dasar harus tetap: posisi ranjang, meja, lampu, pintu/jendela, dan sumber cahaya.
 - Hindari dekorasi yang terlalu ramai agar fokus tetap pada tokoh, ponsel, dan perubahan waktu.
@@ -117,8 +117,8 @@ Setelah desain kamar disetujui, siapkan:
 - [ ] Persetujuan detail desain karakter dan Character ID final (SLEEPER_01 masih nama kerja).
 - [x] Persetujuan gender dan usia tampak: pria, 28–32 tahun (2026-12-07).
 - [ ] Persetujuan arah wardrobe malam.
-- [ ] Persetujuan gaya kamar tidur dan palet visual.
+- [x] Arah gaya kamar tidur dan palet biru malam + amber hangat disetujui untuk dilanjutkan (2026-12-07).
 - [ ] Persetujuan pembuatan master character reference.
-- [ ] Persetujuan environment/prop reference.
+- [ ] Master environment reference bersih dan prop reference sheet disetujui.
 
 **Status akhir dokumen:** proposal V0.1; tidak ada elemen visual yang dianggap locked sampai pengguna menyetujuinya secara eksplisit.
