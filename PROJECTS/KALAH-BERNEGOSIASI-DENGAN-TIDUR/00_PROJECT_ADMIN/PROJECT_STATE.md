@@ -11,7 +11,7 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 
 ## Aturan wajib
 1. Setiap episode mengikuti **MCDAP + Engagement Bridge**: Mystery → Context → Discovery → Aha Moment → Payoff → Engagement Bridge (CTA + Next-Episode Teaser).
-2. Payoff utama harus selesai sebelum CTA/teaser; Engagement Bridge menggabungkan ajakan like/comment/share/subscribe/follow yang relevan dengan undangan kembali di episode berikutnya.
+2. Setelah payoff, Engagement Bridge wajib memuat tiga elemen: Next-Episode Hook (membuat penasaran tentang video berikutnya), Engagement CTA (pilih like/comment/share/subscribe/follow yang relevan), dan Return Invitation (mengajak bertemu kembali di episode berikutnya).
 3. Satu karakter utama konsisten di seluruh lima episode.
 4. Jangan mulai produksi visual final sebelum master character reference dan Visual Bible disetujui.
 5. Setiap klip Google Flow maksimal 8 detik.
@@ -30,7 +30,7 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 ## Status checkpoint — 2026-12-07
 - Brief dan research notes awal: tersedia.
 - Episode map V0.1: proposal lintas-episode, belum disetujui secara keseluruhan.
-- Storytelling: MCDAP diperluas dengan **Engagement Bridge (CTA + Next-Episode Teaser)** sebagai beat penutup terintegrasi. CTA dipilih seperlunya, natural, dan tidak mengganggu payoff atau batas 60 detik.
+- Storytelling: MCDAP diperluas dengan **Engagement Bridge (Next-Episode Hook + CTA + Return Invitation)**. Hook memancing penasaran tentang video selanjutnya; CTA dipilih seperlunya; penonton diajak kembali. Payoff episode berjalan harus tetap tuntas dan durasi total 60 detik.
 - Episode 1 breakdown V0.1: **disetujui pengguna**.
 - Episode 1 script/VO V0.1: **disetujui dan dikunci pengguna**; acuan produksi.
 - Visual Bible V0.1: arah gender/usia karakter (pria, 28–32 tahun) disetujui pengguna; detail desain dan Visual Bible masih menunggu approval.
