@@ -2,10 +2,17 @@
 
 Serial edukasi-hiburan tentang kebiasaan manusia menunda tidur dan bernegosiasi dengan alarm.
 
-## Storytelling framework wajib
-**MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF**
+## Storytelling framework wajib — MCDAP Framework
 
-Setiap episode menyelesaikan payoff utamanya sebelum next-episode teaser.
+Nama kerja resmi formula serial ini adalah **MCDAP Framework (Mystery → Context → Discovery → Aha Moment → Payoff)** atau **5-Stage Storytelling Framework**. MCDAP adalah nama internal/deskriptif untuk kerangka produksi proyek, bukan klaim sebagai teori akademis baku.
+
+1. **Mystery** — membuka pertanyaan atau kontradiksi yang memancing rasa ingin tahu.
+2. **Context** — memberi konteks dan tujuan agar situasi dipahami.
+3. **Discovery** — mengembangkan petunjuk, fakta, atau eskalasi.
+4. **Aha Moment** — mengungkap pemahaman atau insight utama.
+5. **Payoff** — memberi jawaban dan penyelesaian yang memuaskan.
+
+Setiap episode wajib menjalankan kelima tahap secara berurutan. Payoff utama harus selesai sebelum next-episode teaser; teaser ditempatkan setelah payoff dan tidak boleh melemahkan penyelesaian episode.
 
 ## Episode
 - [Episode 1 — Besok Aku Tidur Tepat Waktu](EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/README.md)
