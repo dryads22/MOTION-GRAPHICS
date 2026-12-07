@@ -3,7 +3,7 @@
 | Tanggal | Area | Keputusan / perubahan | Status |
 |---|---|---|---|
 | 2026-12-07 | Struktur penyimpanan | Episode 1 memiliki folder induk tersendiri; semua materi episode disimpan di dalamnya. | Diterapkan |
-| 2026-12-07 | Storytelling | Formula wajib Mystery → Context → Discovery → Aha Moment → Payoff; teaser setelah payoff. | Terkunci |
+| 2026-12-07 | Storytelling | Formula lima tahap diberi nama internal proyek **MCDAP Framework** (Mystery → Context → Discovery → Aha Moment → Payoff); teaser setelah payoff. | Terkunci |
 | 2026-12-07 | Durasi/format | 60 detik, 9:16, Google Flow maksimal 8 detik per klip. | Terkunci |
 | 2026-12-07 | Konsep Episode 1 | Pengguna menyetujui Breakdown V0.1. | Approved |
 | 2026-12-07 | Script/VO Episode 1 | Pengguna memberi instruksi “Lock dan lanjut”; E01_SCRIPT_VO_V0.1.md dikunci sebagai acuan produksi. | Approved / Locked |
