@@ -36,7 +36,7 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 - Visual Bible V0.1: arah desain dasar SLEEPER_01 disetujui pengguna untuk dilanjutkan pada 2026-12-07 (pria 28–32 tahun; rambut hitam tebal sedikit bergelombang; rona kulit natural medium-light; proporsi natural sedikit ramping; kaus biru baja dan celana lounge abu-abu arang). Persetujuan ini belum mengunci file master image final maupun keseluruhan Visual Bible.
 - Character ID kerja: SLEEPER_01; arah desain dasar disetujui untuk diteruskan. Lembar master bersih masih perlu ditetapkan dan diarsipkan; jangan anggap tulisan “LOCKED” yang tertanam pada gambar AI sebagai status persetujuan.
 - Master character reference: preview dibuat di percakapan; arah desain dasarnya disetujui untuk diteruskan, tetapi master image final belum ditetapkan dan belum disimpan ke GitHub.
-- Environment/prop master references: concept preview `ENV_BEDROOM_01` telah dibuat di percakapan pada 2026-12-07; masih menunggu review dan approval pengguna. Belum menjadi environment master final dan belum diarsipkan ke GitHub.
+- Environment `ENV_BEDROOM_01`: pengguna memberi persetujuan untuk melanjutkan concept preview pada 2026-12-07. Arah desain kamar (ranjang, nightstand, lampu amber, jendela malam, rak/dekorasi, palet biru-amber) disetujui sebagai dasar; belum menjadi master image final dan belum diarsipkan ke GitHub. Prop reference sheet terpisah masih perlu dibuat dan ditinjau.
 - Storyboard/keyframes: belum dibuat.
 - Prompt Google Flow: belum dibuat.
 - Produksi media: belum dimulai.
