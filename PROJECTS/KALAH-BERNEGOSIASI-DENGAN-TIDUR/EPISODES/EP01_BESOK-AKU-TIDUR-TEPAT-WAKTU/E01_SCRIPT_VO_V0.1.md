@@ -6,7 +6,7 @@
 **Format:** 9:16 vertikal  
 **Gaya:** 3D cinematic realistis  
 **Platform generasi:** Google Flow, maksimal 8 detik per klip  
-**Formula:** MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF → NEXT-EPISODE TEASER
+**Formula:** MCDAP Framework — MYSTERY → CONTEXT → DISCOVERY → AHA MOMENT → PAYOFF; NEXT-EPISODE TEASER setelah payoff
 
 ## Catatan akurasi sebelum script
 
