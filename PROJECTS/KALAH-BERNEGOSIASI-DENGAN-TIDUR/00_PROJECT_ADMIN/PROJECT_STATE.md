@@ -59,3 +59,11 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Belum ada master PNG terpisah yang layak dan disetujui untuk `ENV_BEDROOM_01` maupun prop references. Output komposit yang tidak sesuai identitas proyek tidak boleh dijadikan aset kanon.
 - Jalur unggah biner GitHub melalui konektor belum terbukti berhasil untuk PNG berukuran penuh. Sampai commit dan verifikasi repository berhasil, gunakan unggah manual melalui GitHub web/app sebagai prosedur transfer.
 - Langkah aktif: review kandidat `SLEEPER_01`; setelah disetujui, lanjutkan pembuatan master environment dan prop sheet terpisah, lalu kumpulkan approval Visual Bible sebelum storyboard Episode 1.
+
+
+## Keputusan terbaru — 2026-12-09
+- Pengguna memberi instruksi **“Lock dan lanjut”**. Yang dikunci pada tahap ini adalah **arah desain** SLEEPER_01 dan ENV_BEDROOM_01, bukan file master PNG atau keseluruhan Visual Bible V1.0.
+- Props tetap berstatus proposal sampai approval final. Gambar komposit Visual Bible yang dihasilkan pada sesi ini hanya preview; bukan master karakter/environment/props terpisah dan bukan aset kanon.
+- Storyboard Episode 1 V0.1 disimpan sebagai draft perencanaan non-final di `EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/E01_STORYBOARD_PLAN_V0.1.md`. Draft ini mengikuti script/VO V0.1 yang terkunci dan tidak mengotorisasi produksi keyframe final.
+- Script V0.1 tetap utuh. Kekurangan CTA dan Return Invitation pada ending V0.1 harus ditangani melalui revisi V0.2 terpisah dan approval pengguna; jangan menimpa versi terkunci.
+- Langkah aktif: review storyboard draft; setelah itu selesaikan master image karakter/environment dan approval props, finalisasi Visual Bible V1.0, baru lanjut keyframes dan prompt Google Flow.
