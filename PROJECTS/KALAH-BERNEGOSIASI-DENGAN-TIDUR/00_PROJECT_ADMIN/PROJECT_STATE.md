@@ -50,3 +50,12 @@ File ini adalah **checkpoint lintas-chat dan lintas-akun**. GitHub adalah sumber
 
 ## Arsip visual dan prompt\n- Prompt karakter: `04_VISUAL_BIBLE/PROMPTS/SLEEPER_01_CHARACTER_TURNAROUND_V0.1.md`\n- Prompt environment: `04_VISUAL_BIBLE/PROMPTS/ENV_BEDROOM_01_ENVIRONMENT_MASTER_V0.1.md`\n- Prompt props: `04_VISUAL_BIBLE/PROMPTS/ENV_BEDROOM_01_PROP_REFERENCE_V0.1.md`\n- Catatan teknis: konektor GitHub yang tersedia saat ini mendukung commit file teks, tetapi tidak menyediakan jalur upload binary PNG dari file hasil generasi. Karena itu, gambar tetap ada sebagai hasil generasi di percakapan/runtime, belum berada di repository. Jangan menyatakan file gambar sudah tersimpan di GitHub sampai upload binary berhasil diverifikasi.\n\n## Protokol checkpoint
 Setiap milestone harus memperbarui status approval, file terkait, keputusan continuity, dan langkah berikutnya; lalu commit ke GitHub.
+
+
+## Update operasional — 2026-12-09
+- Kandidat PNG terpisah untuk turnaround karakter `SLEEPER_01` telah berhasil dibuat pada sesi ini: 1536 × 1024 PNG, file lokal `a_clean_studio_character_reference_sheet_turnaroun.png`.
+- Status kandidat: **menunggu review/approval pengguna sebagai master reference**. Jangan menyebutnya master final atau menganggap Visual Bible V1.0 telah disetujui.
+- File kandidat tersedia untuk diunduh dari percakapan; **belum diunggah ke GitHub**.
+- Belum ada master PNG terpisah yang layak dan disetujui untuk `ENV_BEDROOM_01` maupun prop references. Output komposit yang tidak sesuai identitas proyek tidak boleh dijadikan aset kanon.
+- Jalur unggah biner GitHub melalui konektor belum terbukti berhasil untuk PNG berukuran penuh. Sampai commit dan verifikasi repository berhasil, gunakan unggah manual melalui GitHub web/app sebagai prosedur transfer.
+- Langkah aktif: review kandidat `SLEEPER_01`; setelah disetujui, lanjutkan pembuatan master environment dan prop sheet terpisah, lalu kumpulkan approval Visual Bible sebelum storyboard Episode 1.
