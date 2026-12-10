@@ -3,14 +3,19 @@
 Folder ini adalah sumber utama seluruh materi spesifik Episode 01.
 
 ## Status
-- Breakdown konsep V0.1: **Approved**.
-- Script & VO V0.1: **Approved / Locked**.
-- Visual Bible bersama V0.1: tersedia sebagai proposal; menunggu review.
-- Master character/environment references: belum dibuat atau dikunci.
+- Breakdown konsep V0.1: **APPROVED** oleh pengguna.
+- Script & VO V0.1: **APPROVED / LOCKED** oleh pengguna; jangan ditimpa.
+- Arah desain SLEEPER_01: **disetujui untuk diteruskan**; master PNG final belum ditetapkan/diarsipkan.
+- Arah desain ENV_BEDROOM_01: **disetujui untuk diteruskan**; master PNG final belum ditetapkan/diarsipkan.
+- Prop reference: **proposal; menunggu approval final**.
+- Visual Bible V1.0: **belum final**.
+- Storyboard Plan V0.1: **draft perencanaan; menunggu review pengguna**.
+- Keyframes dan prompt Google Flow final: **belum dimulai**.
 
 ## Dokumen aktif
-- [Concept Breakdown V0.1](E01_CONCEPT_BREAKDOWN_V0.1.md)
+- [Concept Breakdown V0.1 — APPROVED](E01_CONCEPT_BREAKDOWN_V0.1.md)
 - [Script & Voice-over V0.1 — LOCKED](E01_SCRIPT_VO_V0.1.md)
+- [Storyboard Plan V0.1 — DRAFT](E01_STORYBOARD_PLAN_V0.1.md)
 - [Decision & Approval Log](E01_DECISIONS_LOG.md)
 - [Shared Visual Bible V0.1 — proposal](../../04_VISUAL_BIBLE/VISUAL_BIBLE_V0.1.md)
 
@@ -24,7 +29,7 @@ Folder ini adalah sumber utama seluruh materi spesifik Episode 01.
 - `E01_EDIT_*.md` — editing, sound design, QC.
 - Subfolder `KEYFRAMES/`, `GENERATED_MEDIA/`, `DELIVERABLES/` dibuat saat aset terkait mulai diproduksi.
 
-## Continuity
-Karakter utama, environment, wardrobe, dan prop mengikuti Visual Bible bersama yang disetujui. Jangan menghasilkan visual final atau mengubah identitas karakter sebelum master reference dikunci.
+## Continuity dan approval
+Karakter utama, environment, wardrobe, dan prop mengikuti Visual Bible bersama. Arah desain karakter dan environment telah disetujui untuk diteruskan, tetapi master reference final dan keseluruhan Visual Bible belum dikunci. Jangan menghasilkan keyframe/klip final sebelum Visual Bible disetujui.
 
-Semua keputusan dan approval dicatat di `E01_DECISIONS_LOG.md`.
+Semua keputusan dan approval dicatat di [E01_DECISIONS_LOG.md](E01_DECISIONS_LOG.md).
