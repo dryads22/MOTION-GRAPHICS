@@ -67,3 +67,14 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Storyboard Episode 1 V0.1 disimpan sebagai draft perencanaan non-final di `EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/E01_STORYBOARD_PLAN_V0.1.md`. Draft ini mengikuti script/VO V0.1 yang terkunci dan tidak mengotorisasi produksi keyframe final.
 - Script V0.1 tetap utuh. Kekurangan CTA dan Return Invitation pada ending V0.1 harus ditangani melalui revisi V0.2 terpisah dan approval pengguna; jangan menimpa versi terkunci.
 - Langkah aktif: review storyboard draft; setelah itu selesaikan master image karakter/environment dan approval props, finalisasi Visual Bible V1.0, baru lanjut keyframes dan prompt Google Flow.
+
+
+## Audit kontinuitas — 2026-12-10
+- Riwayat chat dan file GitHub aktif telah diperiksa ulang.
+- Breakdown konsep Episode 1 V0.1 memang telah disetujui pengguna pada 2026-12-07. Beberapa metadata lama pada file konsep/log masih menulis “menunggu persetujuan”; Decision Log dan README Episode 1 telah diselaraskan.
+- Script & VO V0.1 tetap APPROVED / LOCKED; tidak diubah.
+- Storyboard Plan V0.1 benar-benar ada di GitHub sebagai draft perencanaan non-final. File ini belum disetujui dan tidak mengizinkan keyframe final atau prompt Google Flow.
+- Arah desain SLEEPER_01 dan ENV_BEDROOM_01 dikunci untuk diteruskan; master PNG final belum semuanya ditetapkan dan diverifikasi tersimpan di GitHub.
+- Props masih menunggu approval final.
+- Visual Bible V1.0 belum final. Tahap berikutnya adalah review storyboard draft dan menuntaskan master references/approval props sebelum produksi visual final.
+- Kebutuhan Engagement Bridge (Next-Episode Hook + CTA + Return Invitation) pada ending belum tercakup lengkap di Script V0.1; jika diperbarui, buat Script & VO V0.2 sebagai revisi baru dan minta persetujuan. Jangan timpa V0.1.
