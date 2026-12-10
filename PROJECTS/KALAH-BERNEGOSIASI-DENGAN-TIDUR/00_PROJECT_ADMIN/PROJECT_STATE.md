@@ -99,3 +99,10 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Pengguna memberi instruksi “Lanjut” setelah diminta meninjau Storyboard Plan V0.2; dicatat sebagai persetujuan Storyboard V0.2 sebagai dasar pengembangan.
 - Storyboard V0.2 berstatus **APPROVED AS BASIS**, bukan persetujuan Visual Bible, keyframe, atau produksi final. Storyboard V0.1 tetap utuh.
 - Tahap aktif berikutnya: menyelesaikan master reference karakter, environment, dan props; finalisasi Visual Bible V1.0 setelah seluruh referensi visual disetujui.
+
+
+## Update lanjutan — 2026-12-10
+- Storyboard Plan V0.2 disetujui pengguna sebagai **APPROVED AS BASIS**; status telah diperbarui pada dokumen storyboard, README episode, dan Decision Log. Ini bukan approval keyframe atau produksi final.
+- Preview prop reference terpisah untuk `PROP_PHONE_01`, `PROP_CLOCK_01`, `PROP_CHARGER_01`, `PROP_BEDSIDE_01`, dan `PROP_LAMP_01` berhasil dibuat pada sesi ini. Status: menunggu review/approval pengguna; bukan master final dan belum diunggah sebagai PNG ke GitHub.
+- Prompt prop reference tetap di `04_VISUAL_BIBLE/PROMPTS/ENV_BEDROOM_01_PROP_REFERENCE_V0.1.md` dan telah diperbarui dengan catatan preview.
+- Tahap aktif: review preview prop reference. Master character/environment image dan Visual Bible V1.0 masih perlu ditetapkan/disahkan sebelum keyframe final.
