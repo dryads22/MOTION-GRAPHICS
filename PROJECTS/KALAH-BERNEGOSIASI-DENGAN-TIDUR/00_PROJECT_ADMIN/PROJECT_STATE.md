@@ -94,3 +94,8 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - V0.2 memuat Next-Episode Hook, CTA, dan Return Invitation setelah Payoff. Target 60 detik tetap perlu diuji dengan rekaman VO aktual.
 - Storyboard Plan V0.2 telah dibuat sebagai **DRAFT** berdasarkan timecode Script V0.2; menunggu review pengguna. Storyboard V0.1 tetap APPROVED AS BASIS dan tidak diubah.
 - Langkah aktif: review/approval Storyboard V0.2. Setelah itu, selesaikan master references, approval props, dan Visual Bible V1.0 sebelum produksi keyframe final.
+
+## Update approval storyboard — 2026-12-10
+- Pengguna memberi instruksi “Lanjut” setelah diminta meninjau Storyboard Plan V0.2; dicatat sebagai persetujuan Storyboard V0.2 sebagai dasar pengembangan.
+- Storyboard V0.2 berstatus **APPROVED AS BASIS**, bukan persetujuan Visual Bible, keyframe, atau produksi final. Storyboard V0.1 tetap utuh.
+- Tahap aktif berikutnya: menyelesaikan master reference karakter, environment, dan props; finalisasi Visual Bible V1.0 setelah seluruh referensi visual disetujui.
