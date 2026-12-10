@@ -31,3 +31,5 @@
 | 2026-12-10 | Script/VO Episode 1 | Script & VO V0.2 disetujui pengguna sebagai revisi terpisah yang memuat Next-Episode Hook, CTA, dan Return Invitation dalam target 60 detik. V0.1 tetap locked dan tidak ditimpa. | APPROVED / LOCKED |
 
 | 2026-12-10 | Storyboard Episode 1 V0.2 | Pengguna menyetujui storyboard sebagai dasar pengembangan, diselaraskan dengan Script & VO V0.2; 11 klip direncanakan, masing-masing maksimal 8 detik. | APPROVED AS BASIS; bukan approval keyframe final |
+
+| 2026-12-10 | Props continuity | Preview sheet terpisah untuk lima prop kamar berhasil dibuat untuk ditinjau. Belum dianggap aset kanon sampai pengguna menyetujui; PNG belum diunggah ke GitHub. | PREVIEW; menunggu approval |
