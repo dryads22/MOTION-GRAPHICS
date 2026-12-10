@@ -8,7 +8,7 @@ Folder ini adalah sumber utama seluruh materi spesifik Episode 01.
 - Script & VO V0.2: **APPROVED / LOCKED** oleh pengguna pada 2026-12-10; versi acuan untuk storyboard revisi. V0.1 tetap utuh.
 - Arah desain SLEEPER_01: **disetujui untuk diteruskan**; master PNG final belum ditetapkan/diarsipkan.
 - Arah desain ENV_BEDROOM_01: **disetujui untuk diteruskan**; master PNG final belum ditetapkan/diarsipkan.
-- Prop reference: **proposal; menunggu approval final**.
+- Prop reference: **preview dibuat 2026-12-10; menunggu approval final**.
 - Visual Bible V1.0: **belum final**.
 - Storyboard Plan V0.1: **APPROVED AS BASIS** oleh pengguna pada 2026-12-10.
 - Storyboard Plan V0.2: **APPROVED AS BASIS** oleh pengguna pada 2026-12-10; bukan approval keyframe/produksi visual final.
