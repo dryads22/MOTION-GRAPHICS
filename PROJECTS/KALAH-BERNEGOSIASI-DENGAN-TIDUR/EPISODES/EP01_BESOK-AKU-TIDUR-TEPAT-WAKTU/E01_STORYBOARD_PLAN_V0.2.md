@@ -1,6 +1,6 @@
 # EPISODE 01 — STORYBOARD PLAN V0.2
 
-**Status:** DRAFT — disusun berdasarkan Script & VO V0.2 yang telah APPROVED / LOCKED; menunggu review storyboard.  
+**Status:** APPROVED AS STORYBOARD BASIS oleh pengguna pada 2026-12-10; bukan persetujuan keyframe atau produksi visual final.  
 **Acuan narasi:** `E01_SCRIPT_VO_V0.2.md` (APPROVED / LOCKED pada 2026-12-10).  
 **Storyboard V0.1:** tetap APPROVED AS BASIS dan tidak diubah.  
 **Durasi target:** 60 detik. **Format:** 9:16 vertikal. **Gaya:** cinematic realistic 3D.  
@@ -63,6 +63,6 @@ Setiap klip maksimal 8 detik. Pecah shot menjadi klip terpisah bila gerak/VO mem
 - [x] Payoff selesai sebelum Engagement Bridge.
 - [x] Memuat Next-Episode Hook, CTA, dan Return Invitation.
 - [x] Semua klip maksimal 8 detik.
-- [ ] Storyboard V0.2 disetujui pengguna.
+- [x] Storyboard V0.2 disetujui pengguna pada 2026-12-10.
 - [ ] VO aktual direkam dan durasi 60 detik diverifikasi.
 - [ ] Visual Bible V1.0 disetujui sebelum keyframe final.
