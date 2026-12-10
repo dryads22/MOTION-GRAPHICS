@@ -65,7 +65,7 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Pengguna memberi instruksi **“Lock dan lanjut”**. Yang dikunci pada tahap ini adalah **arah desain** SLEEPER_01 dan ENV_BEDROOM_01, bukan file master PNG atau keseluruhan Visual Bible V1.0.
 - Props tetap berstatus proposal sampai approval final. Gambar komposit Visual Bible yang dihasilkan pada sesi ini hanya preview; bukan master karakter/environment/props terpisah dan bukan aset kanon.
 - Storyboard Episode 1 V0.1 disimpan sebagai draft perencanaan non-final di `EPISODES/EP01_BESOK-AKU-TIDUR-TEPAT-WAKTU/E01_STORYBOARD_PLAN_V0.1.md`. Draft ini mengikuti script/VO V0.1 yang terkunci dan tidak mengotorisasi produksi keyframe final.
-- Script V0.1 tetap utuh. Kekurangan CTA dan Return Invitation pada ending V0.1 harus ditangani melalui revisi V0.2 terpisah dan approval pengguna; jangan menimpa versi terkunci.
+- Script V0.1 tetap utuh dan terkunci. Revisi V0.2 terpisah telah disetujui pengguna pada 2026-12-10; V0.2 menjadi acuan naskah untuk storyboard revisi.
 - Langkah aktif: review storyboard draft; setelah itu selesaikan master image karakter/environment dan approval props, finalisasi Visual Bible V1.0, baru lanjut keyframes dan prompt Google Flow.
 
 
@@ -83,5 +83,7 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 ## Update persetujuan — 2026-12-10
 - Pengguna menyetujui `E01_STORYBOARD_PLAN_V0.1.md` sebagai dasar tahap berikutnya. Status file diperbarui menjadi APPROVED AS BASIS; bukan persetujuan keyframe/produksi final.
 - Draft `E01_SCRIPT_VO_V0.2.md` dibuat untuk menambahkan Next-Episode Hook, CTA, dan Return Invitation dengan target total 60 detik. V0.1 tetap utuh dan terkunci.
-- Script V0.2 masih menunggu persetujuan pengguna dan uji durasi VO aktual.
+- Script V0.2 telah disetujui pengguna pada 2026-12-10 dan dikunci sebagai revisi terpisah; V0.1 tetap utuh.
+- Target durasi V0.2 adalah 60 detik; durasi aktual masih perlu diverifikasi setelah rekaman VO.
+- Langkah berikutnya: buat Storyboard V0.2 yang selaras dengan timecode Script V0.2; jangan mulai keyframe final sebelum Visual Bible V1.0 disetujui.
 - Langkah berikutnya: review Script V0.2; bila disetujui, selaraskan storyboard turunan, lalu lanjutkan master references dan Visual Bible V1.0 sebelum produksi keyframe final.
