@@ -1,7 +1,7 @@
 # EPISODE 01 — SCRIPT & VOICE-OVER V0.2
 
 **Judul:** Besok Aku Tidur Tepat Waktu  
-**Status:** DRAFT REVISI — menunggu persetujuan pengguna; bukan pengganti V0.1  
+**Status:** APPROVED / LOCKED oleh pengguna pada 2026-12-10; versi acuan untuk penyelarasan storyboard. Bukan pengganti V0.1  
 **Durasi target:** 60 detik  
 **Format:** 9:16 vertikal  
 **Gaya:** 3D cinematic realistis  
@@ -15,7 +15,7 @@ V0.2 mempertahankan pesan inti dan definisi ilmiah V0.1, tetapi merapikan timing
 2. Engagement CTA — ajakan interaksi yang ringkas dan natural.
 3. Return Invitation — mengajak penonton kembali pada episode berikutnya.
 
-**V0.1 tetap APPROVED / LOCKED dan tidak diubah.** V0.2 ini masih draft untuk review pengguna.
+**V0.1 tetap APPROVED / LOCKED dan tidak diubah.** V0.2 ini telah disetujui pengguna pada 2026-12-10 sebagai revisi terpisah.
 
 ## A. Timed script — target 60 detik
 
@@ -94,11 +94,11 @@ Referensi awal:
 - [x] Engagement CTA disertakan.
 - [x] Return Invitation disertakan.
 - [ ] Rekaman VO diuji untuk memastikan total tepat 60 detik.
-- [ ] V0.2 disetujui pengguna.
+- [x] V0.2 disetujui pengguna pada 2026-12-10.
 
 ## G. Perbedaan dari V0.1
 
 - V0.1 tetap utuh dan terkunci.
 - V0.2 merapikan narasi agar lebih ringkas untuk menyediakan ruang bagi CTA dan ajakan kembali.
 - Ending V0.2 memiliki hook Episode 2, CTA, dan return invitation secara eksplisit.
-- Setelah V0.2 disetujui, storyboard turunan dapat diselaraskan pada versi revisi tanpa mengubah persetujuan storyboard V0.1 sebagai dasar.
+- V0.2 telah disetujui; storyboard turunan akan diselaraskan pada versi revisi tanpa mengubah persetujuan storyboard V0.1 sebagai dasar.
