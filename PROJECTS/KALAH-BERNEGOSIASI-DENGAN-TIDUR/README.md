@@ -48,5 +48,6 @@ Satu karakter utama yang sama di kelima episode. Master character reference dan 
 - Checkpoint: [PROJECT_STATE.md](00_PROJECT_ADMIN/PROJECT_STATE.md)
 - Instruksi lanjut lintas chat/akun: [RESUME_INSTRUCTIONS.md](00_PROJECT_ADMIN/RESUME_INSTRUCTIONS.md)
 - Visual Bible bersama: [VISUAL_BIBLE_V0.1.md](04_VISUAL_BIBLE/VISUAL_BIBLE_V0.1.md)
+- Arsip semua prompt visual yang sudah tersedia: [ALL_VISUAL_GENERATION_PROMPTS_V0.1.md](04_VISUAL_BIBLE/PROMPTS/ALL_VISUAL_GENERATION_PROMPTS_V0.1.md)
 
 GitHub adalah sumber kebenaran proyek. Ikuti approval gates dan jangan menganggap draft sebagai approved.
