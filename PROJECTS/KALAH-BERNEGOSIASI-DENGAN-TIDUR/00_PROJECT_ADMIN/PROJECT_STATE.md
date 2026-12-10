@@ -106,3 +106,10 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Preview prop reference terpisah untuk `PROP_PHONE_01`, `PROP_CLOCK_01`, `PROP_CHARGER_01`, `PROP_BEDSIDE_01`, dan `PROP_LAMP_01` berhasil dibuat pada sesi ini. Status: menunggu review/approval pengguna; bukan master final dan belum diunggah sebagai PNG ke GitHub.
 - Prompt prop reference tetap di `04_VISUAL_BIBLE/PROMPTS/ENV_BEDROOM_01_PROP_REFERENCE_V0.1.md` dan telah diperbarui dengan catatan preview.
 - Tahap aktif: review preview prop reference. Master character/environment image dan Visual Bible V1.0 masih perlu ditetapkan/disahkan sebelum keyframe final.
+
+
+## Prompt archive checkpoint — 2026-12-10
+- Tiga prompt visual yang telah disiapkan (turnaround SLEEPER_01, environment master ENV_BEDROOM_01, dan prop reference ENV_BEDROOM_01) tersedia sebagai file Markdown terpisah di `04_VISUAL_BIBLE/PROMPTS/`.
+- Ketiga teks prompt juga telah dikonsolidasikan ke `04_VISUAL_BIBLE/PROMPTS/ALL_VISUAL_GENERATION_PROMPTS_V0.1.md` untuk akses cepat.
+- Indeks prompt ditautkan dari README Visual Bible dan README proyek.
+- Prompt keyframe Episode 1 dan prompt klip Google Flow belum dibuat; akan ditulis sebagai file teks berversi setelah approval gate visual/keyframe terpenuhi. Tidak ada prompt yang diklaim sudah dibuat jika belum ada.
