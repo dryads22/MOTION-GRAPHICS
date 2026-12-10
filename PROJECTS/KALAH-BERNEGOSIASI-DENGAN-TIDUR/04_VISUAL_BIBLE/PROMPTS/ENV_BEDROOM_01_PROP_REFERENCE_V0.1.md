@@ -2,7 +2,7 @@
 
 **Asset:** Bedroom prop reference sheet  
 **Prop IDs:** PROP_PHONE_01, PROP_CLOCK_01, PROP_CHARGER_01, PROP_BEDSIDE_01, PROP_LAMP_01  
-**Status:** Direction proposed for production continuity; final prop approval is tracked separately.
+**Status:** PREVIEW GENERATED on 2026-12-10; awaiting user review/approval. Not a locked master asset.
 
 ## Generation prompt
 Create a polished professional 3D prop reference board for “KALAH BERNEGOSIASI DENGAN TIDUR”, titled “PROP REFERENCE SHEET — ENV_BEDROOM_01”. On a dark neutral studio background, present five clearly separated, individually labeled product-style render panels: (1) PROP_PHONE_01, a simple modern black smartphone with a dark screen; (2) PROP_CLOCK_01, a compact black rectangular digital alarm clock with an unlit dark display; (3) PROP_CHARGER_01, a simple white wall charger with a neatly coiled white cable; (4) PROP_BEDSIDE_01, a compact two-drawer walnut bedside table with understated dark handles; and (5) PROP_LAMP_01, a simple bedside table lamp with a warm amber glowing fabric shade and wood-toned base.
@@ -17,3 +17,7 @@ Use consistent scale cues, realistic materials, controlled soft cinematic studio
 
 ## Output note
 Use as a prop design reference only. Embedded labels are not a source of additional canon. The generated image file must be stored separately as a binary asset once a verified upload route is available.
+
+
+## Preview status — 2026-12-10
+A separate five-prop reference preview was generated for review. It depicts the black smartphone, compact black digital clock, white charger/cable, walnut two-drawer bedside table, and warm amber bedside lamp. The preview is not yet approved as canon and has not been uploaded to GitHub as a binary image. Do not treat generated lettering as a technical specification.
