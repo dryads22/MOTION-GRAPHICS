@@ -26,3 +26,6 @@
 - Persetujuan arah desain tidak otomatis berarti file gambar master sudah disetujui.
 - Draft storyboard tidak mengizinkan produksi keyframe final.
 - Script V0.1 tetap utuh dan terkunci. Kebutuhan CTA + Return Invitation ditangani melalui Script/VO V0.2 terpisah dan memerlukan persetujuan pengguna.
+
+| 2026-12-10 | Storyboard Episode 1 | Pengguna menyetujui E01_STORYBOARD_PLAN_V0.1.md sebagai dasar pengembangan berikutnya. Dokumen tetap shot plan; bukan persetujuan produksi keyframe final. | APPROVED AS BASIS |
+| 2026-12-10 | Script/VO Episode 1 | Draft revisi V0.2 dibuat untuk memuat Next-Episode Hook, CTA, dan Return Invitation dalam target 60 detik. V0.1 tetap locked. | DRAFT; menunggu approval |
