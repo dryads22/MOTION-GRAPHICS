@@ -1,5 +1,5 @@
 # EPISODE 01 — STORYBOARD PLAN V0.1
-**Status:** DRAFT PERENCANAAN — belum disetujui; bukan storyboard final atau instruksi produksi visual final.  
+**Status:** APPROVED AS STORYBOARD BASIS oleh pengguna pada 2026-12-10 — tetap rencana dasar; belum storyboard produksi final.  
 **Acuan narasi:** `E01_SCRIPT_VO_V0.1.md` (APPROVED / LOCKED; jangan ditimpa).  
 **Durasi target:** 60 detik. **Format:** 9:16 vertikal. **Gaya:** cinematic realistic 3D.  
 **Batas Google Flow:** maksimal 8 detik per klip.
@@ -9,6 +9,7 @@
 - Prop reference masih menunggu approval final.
 - Visual Bible V1.0 belum final. Semua shot di bawah adalah rencana naratif/komposisi; jangan dipakai untuk menghasilkan keyframe final sebelum Visual Bible disetujui.
 - Pertahankan satu karakter, wardrobe, kamar, dan prop secara konsisten. Jangan menambah aksesori yang belum disetujui.
+- Pengguna menyetujui storyboard V0.1 sebagai dasar tahap berikutnya pada 2026-12-10. Penyelarasan durasi/ending dengan Script V0.2 akan dicatat pada versi storyboard revisi terpisah jika V0.2 disetujui.
 - Jam digital dan teks waktu ditambahkan saat editing, bukan mengandalkan teks yang dihasilkan AI.
 
 ## Shot plan (60 detik)
@@ -36,4 +37,4 @@
 3. Tetapkan master image karakter dan environment yang bersih, lalu finalisasi Visual Bible V1.0.
 
 ## Status
-**DRAFT — menunggu review pengguna.** Tidak ada keyframe final atau prompt Google Flow final yang dibuat pada tahap ini.
+**APPROVED AS BASIS — 2026-12-10.** Pengguna menyetujui rencana storyboard ini sebagai dasar pengembangan. Dokumen tetap merupakan shot plan, bukan paket produksi visual final. Tidak ada keyframe final atau prompt Google Flow final yang dibuat pada tahap ini.
