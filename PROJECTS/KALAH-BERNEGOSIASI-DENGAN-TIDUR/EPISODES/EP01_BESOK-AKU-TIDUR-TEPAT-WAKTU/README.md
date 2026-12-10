@@ -10,7 +10,8 @@ Folder ini adalah sumber utama seluruh materi spesifik Episode 01.
 - Arah desain ENV_BEDROOM_01: **disetujui untuk diteruskan**; master PNG final belum ditetapkan/diarsipkan.
 - Prop reference: **proposal; menunggu approval final**.
 - Visual Bible V1.0: **belum final**.
-- Storyboard Plan V0.1: **APPROVED AS BASIS** oleh pengguna pada 2026-12-10; storyboard revisi V0.2 perlu dibuat agar selaras dengan Script V0.2 yang telah disetujui.
+- Storyboard Plan V0.1: **APPROVED AS BASIS** oleh pengguna pada 2026-12-10.
+- Storyboard Plan V0.2: **DRAFT** berdasarkan Script V0.2 yang disetujui; menunggu review pengguna.
 - Keyframes dan prompt Google Flow final: **belum dimulai**.
 
 ## Dokumen aktif
@@ -20,6 +21,7 @@ Folder ini adalah sumber utama seluruh materi spesifik Episode 01.
 - [Script & Voice-over V0.1 — LOCKED](E01_SCRIPT_VO_V0.1.md)
 - [Script & Voice-over V0.2 — APPROVED / LOCKED](E01_SCRIPT_VO_V0.2.md)
 - [Storyboard Plan V0.1 — APPROVED AS BASIS](E01_STORYBOARD_PLAN_V0.1.md)
+- [Storyboard Plan V0.2 — DRAFT](E01_STORYBOARD_PLAN_V0.2.md)
 - [Decision & Approval Log](E01_DECISIONS_LOG.md)
 - [Shared Visual Bible V0.1 — proposal](../../04_VISUAL_BIBLE/VISUAL_BIBLE_V0.1.md)
 
