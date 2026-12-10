@@ -2,18 +2,27 @@
 
 | Tanggal | Area | Keputusan / perubahan | Status |
 |---|---|---|---|
-| 2026-12-07 | Struktur penyimpanan | Episode 1 memiliki folder induk tersendiri; semua materi episode disimpan di dalamnya. | Diterapkan |
-| 2026-12-07 | Storytelling | MCDAP diperluas dengan **Engagement Bridge** berisi Next-Episode Hook (membangun rasa penasaran), Engagement CTA (like/comment/share/subscribe/follow yang dipilih seperlunya), dan Return Invitation (ajakan bertemu di episode berikutnya). Payoff episode saat ini wajib tuntas lebih dahulu. | Disetujui pengguna; berlaku untuk pengembangan selanjutnya |
-| 2026-12-07 | Durasi/format | 60 detik, 9:16, Google Flow maksimal 8 detik per klip. | Terkunci |
-| 2026-12-07 | Konsep Episode 1 | Pengguna menyetujui Breakdown V0.1. | Approved |
-| 2026-12-07 | Script/VO Episode 1 | Pengguna memberi instruksi “Lock dan lanjut”; E01_SCRIPT_VO_V0.1.md dikunci sebagai acuan produksi. | Approved / Locked |
-| 2026-12-07 | Akurasi istilah | Visual pembuka menunjukkan tokoh menunda pergi tidur, bukan sekadar tidak bisa tertidur setelah sudah di kasur. | Catatan continuity |
-| 2026-12-07 | Visual Bible | Proposal lintas-episode V0.1 dibuat di folder proyek 04_VISUAL_BIBLE. | Menunggu review |
-| 2026-12-07 | Karakter — gender/usia | Pengguna menyetujui karakter pria dengan usia tampak 28–32 tahun. | Approved (hanya gender/usia) |
-| 2026-12-07 | Karakter — desain visual | Preview awal SLEEPER_01 dan proposal detail wajah/rambut/proporsi/wardrobe dibuat; menunggu review pengguna. | Proposal; belum locked |
-| 2026-12-07 | Environment/props | ENV_BEDROOM_01 dan PROP IDs adalah nama kerja; belum ada master reference yang dikunci. | Belum dikunci |
+| 2026-12-07 | Struktur penyimpanan | Episode 1 memiliki folder induk tersendiri; semua materi spesifik episode disimpan di dalamnya. | Diterapkan |
+| 2026-12-07 | Storytelling | MCDAP diperluas dengan Engagement Bridge: Next-Episode Hook, CTA yang dipilih seperlunya, dan Return Invitation. Payoff episode berjalan wajib tuntas lebih dahulu. | Disetujui pengguna; standar serial |
+| 2026-12-07 | Durasi/format | 60 detik, 9:16, gaya 3D cinematic realistis, Google Flow maksimal 8 detik per klip. | Terkunci |
+| 2026-12-07 | Konsep Episode 1 | Breakdown V0.1 disetujui pengguna. | APPROVED |
+| 2026-12-07 | Script/VO Episode 1 | Script & VO V0.1 disetujui dan dikunci pengguna. Versi ini tidak boleh ditimpa; revisi harus menjadi versi baru. | APPROVED / LOCKED |
+| 2026-12-07 | Akurasi istilah | Pembuka harus menggambarkan tokoh menunda pergi tidur, bukan sekadar tidak bisa tertidur setelah sudah berbaring. | Aturan naratif |
+| 2026-12-07 | Karakter | Arah karakter pria usia tampak 28–32 tahun disetujui; desain SLEEPER_01/turnaround diterima sebagai arah visual untuk diteruskan. | Arah desain disetujui; master PNG final belum diarsipkan |
+| 2026-12-07 | Environment | Arah ENV_BEDROOM_01 dan palet malam biru + lampu amber disetujui untuk diteruskan. | Arah desain disetujui; master PNG final belum diarsipkan |
+| 2026-12-07 | Props | Pengguna meminta proses dilanjutkan; lembar prop masih perlu approval final. | PROPOSAL |
+| 2026-12-09 | Visual Bible | Instruksi “Lock dan lanjut” dikonfirmasi sebagai penguncian arah desain karakter dan environment, bukan penguncian master PNG atau keseluruhan Visual Bible V1.0. | Arah desain LOCKED |
+| 2026-12-09 | Storyboard | E01_STORYBOARD_PLAN_V0.1.md dibuat sebagai draft perencanaan berdasarkan script V0.1. | DRAFT; menunggu review |
+| 2026-12-09 | Aset PNG | Master PNG terpisah untuk environment dan props belum tersedia/terverifikasi di GitHub. Kandidat gambar karakter masih perlu dipastikan sebagai master yang disetujui dan diarsipkan. | BELUM LENGKAP |
+| 2026-12-10 | Audit kontinuitas | Riwayat chat dan GitHub diperiksa ulang. Ditemukan metadata lama yang masih menyebut konsep menunggu persetujuan; status yang benar adalah konsep V0.1 telah disetujui. | Dikoreksi pada log ini |
 
 ## Dokumen terkait
-- Script/VO: [E01_SCRIPT_VO_V0.1.md](E01_SCRIPT_VO_V0.1.md)
-- Visual Bible bersama: [VISUAL_BIBLE_V0.1.md](../../04_VISUAL_BIBLE/VISUAL_BIBLE_V0.1.md)
+- [Concept Breakdown V0.1](E01_CONCEPT_BREAKDOWN_V0.1.md)
+- [Script & VO V0.1 — LOCKED](E01_SCRIPT_VO_V0.1.md)
+- [Storyboard Plan V0.1 — DRAFT](E01_STORYBOARD_PLAN_V0.1.md)
+- [Shared Visual Bible V0.1 — proposal](../../04_VISUAL_BIBLE/VISUAL_BIBLE_V0.1.md)
 
+## Aturan approval
+- Persetujuan arah desain tidak otomatis berarti file gambar master sudah disetujui.
+- Draft storyboard tidak mengizinkan produksi keyframe final.
+- Script V0.1 tetap utuh dan terkunci. Kebutuhan CTA + Return Invitation ditangani melalui Script/VO V0.2 terpisah dan memerlukan persetujuan pengguna.
