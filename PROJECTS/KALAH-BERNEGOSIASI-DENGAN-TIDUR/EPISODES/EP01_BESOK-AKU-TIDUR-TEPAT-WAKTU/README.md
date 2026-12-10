@@ -5,17 +5,19 @@ Folder ini adalah sumber utama seluruh materi spesifik Episode 01.
 ## Status
 - Breakdown konsep V0.1: **APPROVED** oleh pengguna.
 - Script & VO V0.1: **APPROVED / LOCKED** oleh pengguna; jangan ditimpa.
+- Script & VO V0.2: **draft revisi** untuk Engagement Bridge; menunggu approval pengguna.
 - Arah desain SLEEPER_01: **disetujui untuk diteruskan**; master PNG final belum ditetapkan/diarsipkan.
 - Arah desain ENV_BEDROOM_01: **disetujui untuk diteruskan**; master PNG final belum ditetapkan/diarsipkan.
 - Prop reference: **proposal; menunggu approval final**.
 - Visual Bible V1.0: **belum final**.
-- Storyboard Plan V0.1: **draft perencanaan; menunggu review pengguna**.
+- Storyboard Plan V0.1: **APPROVED AS BASIS** oleh pengguna pada 2026-12-10; masih perlu penyelarasan turunan jika Script V0.2 disetujui.
 - Keyframes dan prompt Google Flow final: **belum dimulai**.
 
 ## Dokumen aktif
 - [Concept Breakdown V0.1 — APPROVED](E01_CONCEPT_BREAKDOWN_V0.1.md)
 - [Script & Voice-over V0.1 — LOCKED](E01_SCRIPT_VO_V0.1.md)
-- [Storyboard Plan V0.1 — DRAFT](E01_STORYBOARD_PLAN_V0.1.md)
+- [Script & Voice-over V0.2 — DRAFT](E01_SCRIPT_VO_V0.2.md)
+- [Storyboard Plan V0.1 — APPROVED AS BASIS](E01_STORYBOARD_PLAN_V0.1.md)
 - [Decision & Approval Log](E01_DECISIONS_LOG.md)
 - [Shared Visual Bible V0.1 — proposal](../../04_VISUAL_BIBLE/VISUAL_BIBLE_V0.1.md)
 
