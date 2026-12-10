@@ -30,4 +30,4 @@
 | 2026-12-10 | Storyboard Episode 1 | Pengguna menyetujui E01_STORYBOARD_PLAN_V0.1.md sebagai dasar pengembangan berikutnya. Dokumen tetap shot plan; bukan persetujuan produksi keyframe final. | APPROVED AS BASIS |
 | 2026-12-10 | Script/VO Episode 1 | Script & VO V0.2 disetujui pengguna sebagai revisi terpisah yang memuat Next-Episode Hook, CTA, dan Return Invitation dalam target 60 detik. V0.1 tetap locked dan tidak ditimpa. | APPROVED / LOCKED |
 
-| 2026-12-10 | Storyboard Episode 1 V0.2 | Dibuat berdasarkan Script & VO V0.2 yang telah disetujui, termasuk pemisahan Next-Episode Hook, CTA, dan Return Invitation; 11 klip direncanakan, masing-masing maksimal 8 detik. | DRAFT; menunggu review pengguna |
+| 2026-12-10 | Storyboard Episode 1 V0.2 | Pengguna menyetujui storyboard sebagai dasar pengembangan, diselaraskan dengan Script & VO V0.2; 11 klip direncanakan, masing-masing maksimal 8 detik. | APPROVED AS BASIS; bukan approval keyframe final |
