@@ -78,3 +78,10 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Props masih menunggu approval final.
 - Visual Bible V1.0 belum final. Tahap berikutnya adalah review storyboard draft dan menuntaskan master references/approval props sebelum produksi visual final.
 - Kebutuhan Engagement Bridge (Next-Episode Hook + CTA + Return Invitation) pada ending belum tercakup lengkap di Script V0.1; jika diperbarui, buat Script & VO V0.2 sebagai revisi baru dan minta persetujuan. Jangan timpa V0.1.
+
+
+## Update persetujuan — 2026-12-10
+- Pengguna menyetujui `E01_STORYBOARD_PLAN_V0.1.md` sebagai dasar tahap berikutnya. Status file diperbarui menjadi APPROVED AS BASIS; bukan persetujuan keyframe/produksi final.
+- Draft `E01_SCRIPT_VO_V0.2.md` dibuat untuk menambahkan Next-Episode Hook, CTA, dan Return Invitation dengan target total 60 detik. V0.1 tetap utuh dan terkunci.
+- Script V0.2 masih menunggu persetujuan pengguna dan uji durasi VO aktual.
+- Langkah berikutnya: review Script V0.2; bila disetujui, selaraskan storyboard turunan, lalu lanjutkan master references dan Visual Bible V1.0 sebelum produksi keyframe final.
