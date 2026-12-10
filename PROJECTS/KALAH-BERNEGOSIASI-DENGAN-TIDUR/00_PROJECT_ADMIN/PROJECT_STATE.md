@@ -87,3 +87,10 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Target durasi V0.2 adalah 60 detik; durasi aktual masih perlu diverifikasi setelah rekaman VO.
 - Langkah berikutnya: buat Storyboard V0.2 yang selaras dengan timecode Script V0.2; jangan mulai keyframe final sebelum Visual Bible V1.0 disetujui.
 - Langkah berikutnya: review Script V0.2; bila disetujui, selaraskan storyboard turunan, lalu lanjutkan master references dan Visual Bible V1.0 sebelum produksi keyframe final.
+
+
+## Update persetujuan dan storyboard — 2026-12-10
+- Pengguna menyatakan Script & VO Episode 1 V0.2 **sesuai**; dicatat sebagai **APPROVED / LOCKED**. V0.1 tetap utuh dan tidak ditimpa.
+- V0.2 memuat Next-Episode Hook, CTA, dan Return Invitation setelah Payoff. Target 60 detik tetap perlu diuji dengan rekaman VO aktual.
+- Storyboard Plan V0.2 telah dibuat sebagai **DRAFT** berdasarkan timecode Script V0.2; menunggu review pengguna. Storyboard V0.1 tetap APPROVED AS BASIS dan tidak diubah.
+- Langkah aktif: review/approval Storyboard V0.2. Setelah itu, selesaikan master references, approval props, dan Visual Bible V1.0 sebelum produksi keyframe final.
