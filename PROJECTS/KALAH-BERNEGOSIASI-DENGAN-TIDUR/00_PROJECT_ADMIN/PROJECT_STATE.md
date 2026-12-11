@@ -121,3 +121,12 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Prompt file `04_VISUAL_BIBLE/PROMPTS/SLEEPER_01_CHARACTER_TURNAROUND_V0.1.md` now records this generation and review status.
 - PNG binary has not been uploaded to GitHub; do not claim it is archived there.
 - Next approval gate: user reviews the displayed candidate. After approval, record the character master decision and continue final environment/prop master references before locking Visual Bible V1.0.
+
+
+## Character master approval — 2026-12-11
+- Pengguna secara eksplisit menyatakan **“Terkunci, setujui dan lanjutkan”** untuk kandidat turnaround SLEEPER_01 yang ditampilkan pada percakapan 2026-12-11.
+- Status desain: **APPROVED / LOCKED — SLEEPER_01 MASTER CHARACTER REFERENCE V1.0**. Empat sudut full-body (front, three-quarter, side, back) dan tiga ekspresi close-up menjadi acuan identitas karakter.
+- Elemen identitas yang dikunci: pria dewasa tampak 28–32 tahun; rambut hitam tebal sedikit bergelombang; kulit natural medium-light; proporsi tubuh natural sedikit ramping; kaus polos steel-blue; celana lounge charcoal-gray. Tidak menambahkan aksesori yang tidak disetujui.
+- Persetujuan ini mengesahkan desain yang terlihat pada kandidat; tidak mengesahkan teks/metadata buatan AI sebagai fakta kanon.
+- **Batas arsip:** PNG kandidat belum diunggah ke GitHub. Approval master dicatat di dokumen teks; file gambar tetap harus ditransfer manual ke folder asset yang sesuai atau melalui jalur upload biner yang kelak terverifikasi. Jangan klaim PNG telah berada di repository.
+- Langkah aktif berikutnya: finalisasi master environment ENV_BEDROOM_01 dan prop reference sheet; setelah pengguna meninjau keduanya, kunci Visual Bible V1.0. Belum boleh memulai keyframe final atau prompt produksi Google Flow sebelum Visual Bible V1.0 disetujui.
