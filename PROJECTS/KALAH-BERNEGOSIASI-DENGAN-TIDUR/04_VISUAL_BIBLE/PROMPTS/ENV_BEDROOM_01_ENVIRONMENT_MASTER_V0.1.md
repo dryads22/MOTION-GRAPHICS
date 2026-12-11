@@ -18,3 +18,11 @@ Use realistic 3D materials and natural proportions. The color and lighting desig
 
 ## Output note
 This is a reference sheet for visual continuity, not a final video frame. Any embedded labels are informational only. The generated image file must be stored separately as a binary asset once a verified upload route is available.
+
+
+## Candidate generation update — 2026-12-11
+A new environment reference candidate was generated for review. It presents four views of the same contemporary bedroom at night: wide view from the entrance, reverse view toward the bed, side view from the window side, and a top-down floor plan. It follows the established deep-blue night ambience and warm amber practical-light direction, with a dark upholstered bed, walnut furniture, window blinds/city lights, wall shelf, plants, framed art, and wooden door.
+
+**Status: CANDIDATE — AWAITING USER APPROVAL.** Do not treat this image as the locked environment master until the user explicitly approves it. Its embedded labels are informational and must not override the project layout decisions.
+
+**Binary archive status:** the generated PNG is not uploaded to GitHub. This Markdown file records the prompt and review status only.
