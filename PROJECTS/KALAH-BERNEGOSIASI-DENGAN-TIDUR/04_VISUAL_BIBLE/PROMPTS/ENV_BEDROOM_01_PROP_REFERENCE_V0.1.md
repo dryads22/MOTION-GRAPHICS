@@ -2,7 +2,7 @@
 
 **Asset:** Bedroom prop reference sheet  
 **Prop IDs:** PROP_PHONE_01, PROP_CLOCK_01, PROP_CHARGER_01, PROP_BEDSIDE_01, PROP_LAMP_01  
-**Status:** PREVIEW GENERATED on 2026-12-10; awaiting user review/approval. Not a locked master asset.
+**Status:** APPROVED / LOCKED by user on 2026-12-11 as `ENV_BEDROOM_01 PROP REFERENCE V1.0`.
 
 ## Generation prompt
 Create a polished professional 3D prop reference board for “KALAH BERNEGOSIASI DENGAN TIDUR”, titled “PROP REFERENCE SHEET — ENV_BEDROOM_01”. On a dark neutral studio background, present five clearly separated, individually labeled product-style render panels: (1) PROP_PHONE_01, a simple modern black smartphone with a dark screen; (2) PROP_CLOCK_01, a compact black rectangular digital alarm clock with an unlit dark display; (3) PROP_CHARGER_01, a simple white wall charger with a neatly coiled white cable; (4) PROP_BEDSIDE_01, a compact two-drawer walnut bedside table with understated dark handles; and (5) PROP_LAMP_01, a simple bedside table lamp with a warm amber glowing fabric shade and wood-toned base.
@@ -34,3 +34,16 @@ A clean, isolated five-prop reference sheet was generated for review. It contain
 **Status: CANDIDATE — AWAITING USER APPROVAL.** It is not locked as the final prop master. Earlier broad prop-sheet generations containing unrelated room furnishings, added decor, or incorrect illuminated clock digits are discarded and must not be treated as canonical.
 
 The PNG binary has not been uploaded to GitHub; this file archives the prompt and review status only.
+
+
+## User approval and lock — 2026-12-11
+The user explicitly instructed **“Kunci ini”** for the clean five-prop reference sheet generated on 2026-12-11. This sheet is approved as the canonical prop design reference for:
+- PROP_PHONE_01 — black smartphone.
+- PROP_CLOCK_01 — compact black rectangular digital alarm clock with an unlit dark display.
+- PROP_CHARGER_01 — white wall adapter and white cable.
+- PROP_BEDSIDE_01 — compact two-drawer walnut bedside table.
+- PROP_LAMP_01 — warm amber fabric-shade lamp with a wood-toned base.
+
+Maintain these silhouettes, materials, colors, and proportions across scenes and episodes. Do not import unrelated objects or details from discarded broad prop-sheet generations. The approval is for the clean five-prop sheet only.
+
+**Binary archive status:** the approved PNG has not been uploaded to GitHub. This Markdown file records the prompt and approval only.
