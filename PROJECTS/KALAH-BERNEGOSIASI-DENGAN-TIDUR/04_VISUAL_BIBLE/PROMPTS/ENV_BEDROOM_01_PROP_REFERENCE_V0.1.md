@@ -21,3 +21,16 @@ Use as a prop design reference only. Embedded labels are not a source of additio
 
 ## Preview status — 2026-12-10
 A separate five-prop reference preview was generated for review. It depicts the black smartphone, compact black digital clock, white charger/cable, walnut two-drawer bedside table, and warm amber bedside lamp. The preview is not yet approved as canon and has not been uploaded to GitHub as a binary image. Do not treat generated lettering as a technical specification.
+
+
+## Clean prop-sheet candidate — 2026-12-11
+A clean, isolated five-prop reference sheet was generated for review. It contains only:
+- PROP_PHONE_01: simple black smartphone, front and back views.
+- PROP_CLOCK_01: compact black rectangular digital alarm clock, with an unlit dark display.
+- PROP_CHARGER_01: white wall adapter and neatly coiled white cable.
+- PROP_BEDSIDE_01: compact two-drawer walnut bedside table, front and side views.
+- PROP_LAMP_01: bedside lamp with warm amber fabric shade and wood-toned base.
+
+**Status: CANDIDATE — AWAITING USER APPROVAL.** It is not locked as the final prop master. Earlier broad prop-sheet generations containing unrelated room furnishings, added decor, or incorrect illuminated clock digits are discarded and must not be treated as canonical.
+
+The PNG binary has not been uploaded to GitHub; this file archives the prompt and review status only.
