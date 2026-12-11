@@ -130,3 +130,12 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Persetujuan ini mengesahkan desain yang terlihat pada kandidat; tidak mengesahkan teks/metadata buatan AI sebagai fakta kanon.
 - **Batas arsip:** PNG kandidat belum diunggah ke GitHub. Approval master dicatat di dokumen teks; file gambar tetap harus ditransfer manual ke folder asset yang sesuai atau melalui jalur upload biner yang kelak terverifikasi. Jangan klaim PNG telah berada di repository.
 - Langkah aktif berikutnya: finalisasi master environment ENV_BEDROOM_01 dan prop reference sheet; setelah pengguna meninjau keduanya, kunci Visual Bible V1.0. Belum boleh memulai keyframe final atau prompt produksi Google Flow sebelum Visual Bible V1.0 disetujui.
+
+
+## Environment development update — 2026-12-11
+- Kandidat lembar master ENV_BEDROOM_01 berhasil dibuat: empat panel (wide view dari entrance, reverse view menuju bed, side view dari window side, dan top-down floor plan) dengan palet malam biru dan lampu amber.
+- Status: **CANDIDATE — AWAITING USER APPROVAL**. Belum dikunci sebagai master environment. Pengguna perlu meninjau kesesuaian layout dan konsistensi furniture sebelum approval.
+- Prompt dan status kandidat dicatat di 04_VISUAL_BIBLE/PROMPTS/ENV_BEDROOM_01_ENVIRONMENT_MASTER_V0.1.md.
+- PNG environment belum diunggah ke GitHub.
+- Dua output generasi tambahan yang melenceng menjadi lembar karakter SLEEPER_01, bukan prop reference, **DIABAIKAN dan bukan aset proyek**. Detail metadata yang muncul pada gambar-gambar tersebut (mis. etnisitas, tinggi badan, atau bentuk tubuh yang tidak disetujui) tidak boleh dianggap kanon dan tidak boleh mengubah master SLEEPER_01 yang sudah dikunci.
+- Langkah aktif: minta review kandidat ENV_BEDROOM_01; setelah environment disetujui, siapkan ulang prop reference dengan workflow yang tidak menghasilkan variasi karakter, lalu finalisasi Visual Bible V1.0 setelah seluruh aset visual disetujui.
