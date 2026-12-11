@@ -1,7 +1,7 @@
 # EPISODE 01 — KEYFRAME PLAN V0.1
 
 **Episode:** BESOK AKU TIDUR TEPAT WAKTU  
-**Status:** DRAFT FOR USER REVIEW — not yet approved  
+**Status:** APPROVED / LOCKED by user on 2026-12-11  
 **Narrative source:** E01_SCRIPT_VO_V0.2.md (locked)  
 **Storyboard source:** E01_STORYBOARD_PLAN_V0.2.md (approved as basis)  
 **Visual source:** VISUAL BIBLE V1.0 (approved / locked)  
@@ -41,12 +41,12 @@ The 11 storyboard clips are grouped into 8 visual keyframes to reduce redundant 
 
 ## Approval checklist
 
-- [ ] User approves the 8-keyframe coverage approach.
-- [ ] User approves the proposed framing and emotional progression.
-- [ ] User approves any KF07 split into two pose variants.
-- [ ] Individual keyframe prompts are prepared after plan approval.
+- [x] User approves the 8-keyframe coverage approach.
+- [x] User approves the proposed framing and emotional progression.
+- [x] User approves the KF07A / KF07B pose variants.
+- [x] Individual keyframe prompts prepared in E01_KEYFRAME_PROMPTS_V0.1.md.
 - [ ] Generated keyframe images are reviewed by user before being locked.
 - [ ] Final Google Flow prompts are prepared using approved keyframes.
 - [ ] Recorded VO timing is checked against the 60-second edit.
 
-**Important:** This plan is a proposed production design, not a final storyboard revision, not a keyframe approval, and not a Google Flow prompt pack.
+**Approval note:** The keyframe plan is locked as the approved production plan. This does not automatically approve generated keyframe images; each generated image must still be reviewed and explicitly locked by the user.
