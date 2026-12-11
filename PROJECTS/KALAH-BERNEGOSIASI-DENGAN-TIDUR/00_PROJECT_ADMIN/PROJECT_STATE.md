@@ -113,3 +113,11 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - Ketiga teks prompt juga telah dikonsolidasikan ke `04_VISUAL_BIBLE/PROMPTS/ALL_VISUAL_GENERATION_PROMPTS_V0.1.md` untuk akses cepat.
 - Indeks prompt ditautkan dari README Visual Bible dan README proyek.
 - Prompt keyframe Episode 1 dan prompt klip Google Flow belum dibuat; akan ditulis sebagai file teks berversi setelah approval gate visual/keyframe terpenuhi. Tidak ada prompt yang diklaim sudah dibuat jika belum ada.
+
+
+## Visual development update — 2026-12-11
+- A fresh `SLEEPER_01` turnaround candidate was generated for user review: front, three-quarter, side, and back full-body views plus three facial-expression close-ups. Candidate follows the established steel-blue T-shirt and charcoal-gray lounge pants direction.
+- Status: **CANDIDATE — AWAITING USER APPROVAL**. It is not yet the locked master reference, and Visual Bible V1.0 remains unapproved.
+- Prompt file `04_VISUAL_BIBLE/PROMPTS/SLEEPER_01_CHARACTER_TURNAROUND_V0.1.md` now records this generation and review status.
+- PNG binary has not been uploaded to GitHub; do not claim it is archived there.
+- Next approval gate: user reviews the displayed candidate. After approval, record the character master decision and continue final environment/prop master references before locking Visual Bible V1.0.
