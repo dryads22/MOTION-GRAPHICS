@@ -122,3 +122,24 @@ Setelah desain kamar disetujui, siapkan:
 - [ ] Master environment reference bersih dan prop reference sheet disetujui.
 
 **Status akhir dokumen:** proposal V0.1; tidak ada elemen visual yang dianggap locked sampai pengguna menyetujuinya secara eksplisit.
+
+
+## Approval update — 2026-12-11 (authoritative)
+
+### SLEEPER_01 — APPROVED / LOCKED
+The user explicitly approved the generated turnaround candidate on 2026-12-11 as SLEEPER_01 MASTER CHARACTER REFERENCE V1.0. This decision supersedes earlier statements in this proposal that the character master image or detailed identity remained pending approval.
+
+Locked identity attributes:
+- Adult male, apparent age 28–32.
+- Thick black, slightly wavy hair.
+- Natural medium-light skin tone.
+- Natural, slightly slim average body proportions.
+- Plain steel-blue T-shirt and charcoal-gray lounge pants.
+- The approved turnaround's front, three-quarter, side, and back views, plus its three facial-expression close-ups, are the visual identity anchor. Maintain one consistent face and body across all episodes.
+
+The approved PNG is not yet archived as a binary file in GitHub. The approval is recorded here and in the project state/prompt text only. Do not represent the image as uploaded.
+
+### Remaining approval gates
+- ENV_BEDROOM_01 master environment reference: pending final image review/approval.
+- Props reference sheet (PROP_PHONE_01, PROP_CLOCK_01, PROP_CHARGER_01, PROP_BEDSIDE_01, PROP_LAMP_01): pending final image review/approval.
+- Visual Bible V1.0: not yet approved. Final keyframes and Google Flow production prompts remain gated until environment and props are approved and the Visual Bible is locked.
