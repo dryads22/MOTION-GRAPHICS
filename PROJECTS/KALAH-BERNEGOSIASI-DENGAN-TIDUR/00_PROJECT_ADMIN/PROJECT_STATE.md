@@ -149,3 +149,11 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - The PNG has not been uploaded to GitHub.
 - ENV_BEDROOM_01 environment sheet remains a candidate pending explicit approval; the user's “Lanjut” is treated as permission to continue preparing the next asset, not as a lock decision.
 - Next gate: review the environment candidate and this clean prop candidate; after both are approved, prepare and submit Visual Bible V1.0 for approval.
+
+
+## User workflow directive and prop approval — 2026-12-11
+- Pengguna menyetujui dan mengunci clean five-prop reference sheet sebagai **ENV_BEDROOM_01 PROP REFERENCE V1.0 — APPROVED / LOCKED**. Kelima prop kanon: PROP_PHONE_01, PROP_CLOCK_01, PROP_CHARGER_01, PROP_BEDSIDE_01, PROP_LAMP_01. Detail desain mengacu hanya pada clean sheet yang disetujui; output prop lain yang melenceng diabaikan.
+- **Aturan kerja visual ke depan:** jangan pernah langsung memanggil/gunakan image generation di ChatGPT untuk proyek ini. Jika sebuah tahap membutuhkan gambar, siapkan dan berikan prompt teks yang lengkap agar pengguna sendiri yang menjalankan generasi di platform lain. Tunggu pengguna membawa hasilnya untuk ditinjau. Jangan menghabiskan credit/limit generasi pengguna tanpa instruksi eksplisit baru.
+- ENV_BEDROOM_01 environment master sheet masih berstatus kandidat dan belum disetujui secara eksplisit. Instruksi “Kunci ini” pada 2026-12-11 berlaku untuk clean prop reference sheet, bukan otomatis untuk environment.
+- PNG karakter, environment, dan prop belum terunggah ke GitHub sebagai binary. Jangan menyatakan file gambar sudah tersimpan di repository; yang tersimpan adalah dokumen teks dan catatan approval.
+- Langkah berikutnya: berikan prompt teks revisi/produksi untuk environment master agar pengguna dapat menghasilkan sendiri di platform pilihan; jangan generate gambar di sini.
