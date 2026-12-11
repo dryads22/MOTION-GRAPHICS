@@ -139,3 +139,13 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - PNG environment belum diunggah ke GitHub.
 - Dua output generasi tambahan yang melenceng menjadi lembar karakter SLEEPER_01, bukan prop reference, **DIABAIKAN dan bukan aset proyek**. Detail metadata yang muncul pada gambar-gambar tersebut (mis. etnisitas, tinggi badan, atau bentuk tubuh yang tidak disetujui) tidak boleh dianggap kanon dan tidak boleh mengubah master SLEEPER_01 yang sudah dikunci.
 - Langkah aktif: minta review kandidat ENV_BEDROOM_01; setelah environment disetujui, siapkan ulang prop reference dengan workflow yang tidak menghasilkan variasi karakter, lalu finalisasi Visual Bible V1.0 setelah seluruh aset visual disetujui.
+
+
+## Prop reference development — 2026-12-11
+- A clean five-object prop reference candidate was generated: black smartphone, compact black digital clock with unlit display, white charger/cable, walnut two-drawer bedside table, and warm amber table lamp.
+- Status: **CANDIDATE — AWAITING USER APPROVAL**. Do not treat the embedded labels or any earlier broad prop-sheet outputs as canon. Only the five specified prop IDs are in scope.
+- Earlier off-scope generations that added unrelated furniture/decor or illuminated clock digits have been discarded.
+- Prompt and status are recorded in 04_VISUAL_BIBLE/PROMPTS/ENV_BEDROOM_01_PROP_REFERENCE_V0.1.md.
+- The PNG has not been uploaded to GitHub.
+- ENV_BEDROOM_01 environment sheet remains a candidate pending explicit approval; the user's “Lanjut” is treated as permission to continue preparing the next asset, not as a lock decision.
+- Next gate: review the environment candidate and this clean prop candidate; after both are approved, prepare and submit Visual Bible V1.0 for approval.
