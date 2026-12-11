@@ -157,3 +157,11 @@ Setiap milestone harus memperbarui status approval, file terkait, keputusan cont
 - ENV_BEDROOM_01 environment master sheet masih berstatus kandidat dan belum disetujui secara eksplisit. Instruksi “Kunci ini” pada 2026-12-11 berlaku untuk clean prop reference sheet, bukan otomatis untuk environment.
 - PNG karakter, environment, dan prop belum terunggah ke GitHub sebagai binary. Jangan menyatakan file gambar sudah tersimpan di repository; yang tersimpan adalah dokumen teks dan catatan approval.
 - Langkah berikutnya: berikan prompt teks revisi/produksi untuk environment master agar pengguna dapat menghasilkan sendiri di platform pilihan; jangan generate gambar di sini.
+
+
+## GitHub binary asset transfer tooling — 2026-12-11
+- Added reusable uploader: `tools/github_asset_uploader.py`. It supports binary and text files, batch commits, safe non-force branch updates, and post-upload verification through GitHub Contents API.
+- Added usage guide: `tools/README_GITHUB_ASSET_UPLOAD.md`.
+- The uploader uses a local `GH_TOKEN` environment variable with repository Contents: Read and write permission; token must never be committed or pasted into chat. Files above 50 MB should use Git LFS.
+- Assistant-side direct binary route is also available in the connected GitHub Git Data API tools (Base64 blob → tree → commit → branch update), subject to access to the exact file bytes and practical payload size. For future user-attached assets, use that route when feasible and verify by reading the committed path. Otherwise use the repository uploader locally.
+- Tooling files are committed, but no existing PNG was uploaded as part of this setup. Do not claim any image binary has been transferred until its exact repository path is verified.
